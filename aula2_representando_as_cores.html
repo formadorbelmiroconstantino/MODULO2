@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Representando Cores com CSS3</title>
+</head>
+
+<body>
+    <h1>Representando Cores com CSS3</h1>
+    <p>No CSS, as cores podem ser representadas de diversas formas, desde nomes simples até modelos matemáticos
+        complexos.</p>
+
+    <h3>1. Nomes de Cores (Keywords)</h3>
+    <p>São nomes predefinidos (140 cores padrão).</p>
+    <ul>
+        <li>Exemplo: color: red;, background-color: lightblue;</li>
+    </ul>
+
+    <h3>2. Hexadecimal (HEX)</h3>
+    <p>É a forma mais comum, usando uma combinação de 6 dígitos precedidos por # (base 16: 0-9 e A-F).</p>
+    <ul>
+        <li>Sintaxe: #RRGGBB (Red, Green, Blue).
+        <li>Exemplo: #FF5733;</li>
+        <li>Hex Curto: Se os pares forem iguais, pode-se usar 3 dígitos. Ex: #000; para preto.</li>
+        <li>Com Transparência: #RRGGBBAA (os últimos dois dígitos definem a opacidade).</li>
+    </ul>
+
+    <h3>3. RGB e RGBA</h3>
+    Define a cor pela intensidade de Vermelho, Verde e Azul (0 a 255).
+    <ul>
+        <li>RGB: rgb(255, 87, 51);</li>
+        <li>RGBA: rgba(255, 87, 51, 0.5); (O quarto valor é o Alpha, que define a transparência de 0 a 1). </li>
+    </ul>
+
+    <hr>
+
+    <h3>4. HSL e HSLA</h3>
+    Baseia-se na percepção humana (Matiz, Saturação e Luminosidade). É mais intuitivo para ajustar variações de uma
+    mesma cor.
+    <ul>
+        <li>Hue (Matiz): Cor no círculo cromático (0 a 360).</li>
+        <li>Saturation (Saturação): Percentual de cor (0% cinza, 100% cor total).</li>
+        <li>Lightness (Luminosidade): Brilho (0% preto, 100% branco).</li>
+        <li>Exemplo: hsl(11, 100%, 60%);</li>
+        <li>HSLA: hsla(11, 100%, 60%, 0.8);</li>
+    </ul>
+
+    <h3>5. Cores Modernas (Novidade no CSS)</h3>
+    Formatos mais recentes que suportam uma gama de cores maior (Wide Gamut):
+    <ul>
+        <li>HWB: Hue, Whiteness, Blackness (Matiz, Brancura, Pretuira).</li>
+        <li>OKLCH / LCH: Oferecem uniformidade perceptiva (as cores parecem ter o mesmo brilho para o olho humano).</li>
+        <ul>
+            <li>Exemplo: color: oklch(60% 0.15 20);</li>
+        </ul>
+    </ul>
+
+    <h3>Dicas de Ferramentas:</h3>
+    <ul>
+        <li>Para encontrar combinações: Adobe Color.</li>
+        <li>Para converter formatos e testar acessibilidade: Coolors.</li>
+    </ul>
+    <hr>
+</body>
+
+</html>

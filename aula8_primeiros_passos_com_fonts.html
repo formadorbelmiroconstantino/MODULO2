@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primeiros passos em Tipografia</title>
+    <style>
+      body {
+font-family: 'Helvetica Neue', Arial, sans-serif; /* Fonte principal e fallbacks */
+font-size: 16px; /* Tamanho padrão */
+color: #333; /* Cor de texto padrão */
+line-height: 1.6; /* Espaçamento entre linhas */
+}
+    </style>
+</head>
+
+<body>
+   <main>
+    <h1>Primeiros passos em Tipografia</h1>
+
+    <p>Tipografia é a arte e técnica de organizar letras, caracteres e textos para que a linguagem escrita seja visualmente atraente, clara e legível, envolvendo a escolha de fontes, tamanhos, espaçamentos (entre letras, palavras e linhas) e alinhamento, sendo crucial para a comunicação eficaz e a identidade visual em design gráfico, digital e impresso. Vai além de apenas selecionar fontes, focando na harmonia, no impacto e na experiência do leitor com a mensagem. </p>
+    <hr>
+<h2>Elementos Chave da Tipografia:</h2>
+<ul><li>Fontes (Tipos de Letra): A família de caracteres (ex: Arial, Times New Roman), incluindo variações como negrito e itálico.</li>
+<li>Espaçamento (Kerning, Tracking, Leading): Ajuste entre letras, palavras e linhas para otimizar a leitura.</li>
+<li>Tamanho (Ponto): Escala dos caracteres, adaptando-se a diferentes usos.</li>
+<li>Alinhamento: Organização do texto na página ou tela (justificado, à esquerda, centralizado).</li>
+<li>Cor: Influencia a percepção e a emoção transmitida. </li></ul>
+<hr>
+<h2>Importância:</h2>
+<ul><li>Legibilidade e Acessibilidade: Facilita o reconhecimento das letras e a compreensão do conteúdo. </li>
+ <li>Estética e Emoção: Transmite a personalidade de uma marca ou o tom de uma mensagem (moderno, clássico, divertido). </li>
+ <li>** Comunicação:** Garante que a mensagem seja entregue de forma clara e impactante, sendo fundamental em qualquer projeto visual. </li></ul>
+<hr>
+<h2> Exemplos de Classificação de Fontes:</h2>
+<ul><li>Com Serifa (Serif): Possuem pequenas "pernas" nas extremidades das letras, ótimas para textos longos impressos (ex: Times New Roman).</li>
+<li>Sem Serifa (Sans-serif): Design limpo e moderno, ideal para telas e títulos (ex: <li>Helvetica, Arial, Roboto).</li>
+<li>Caligráficas/Cursivas: Imitam a escrita manual, usadas para títulos e logos.</li>
+<li>Display (Decorativas): Fontes chamativas para títulos e chamadas, não ideais para corpo de texto.</li></ul> 
+<hr>
+<h2>Tipologias em CSS</h2>
+    <p>Para começar com tipografia CSS, defina fontes com font-family, ajuste tamanho com font-size, espessura com font-weight (negrito), estilo com font-style (itálico) e espaçamento com line-height, sempre usando seletores (como body, h1, p) para aplicar as propriedades em seus elementos HTML, começando com CSS externo para organização.</p>
+    <hr>
+    <h2>1. Entendendo o Básico</h2>
+<ul><li>Seletor: O elemento HTML que você quer estilizar (ex: p, h1, body).</li>
+<li>Propriedade: A característica que você quer mudar (ex: font-family, font-size).</li>
+<li>Valor: O novo estilo (ex: Arial, 16px, bold).</li>
+<li>Estrutura: seletor { propriedade: valor; }. </li></ul>
+<hr>
+<h2>2. Propriedades Essenciais</h2>
+<ul><li>font-family: Define a fonte. Use uma lista de fallback (ex: Arial, sans-serif) para navegadores.</li>
+<li>font-size: Define o tamanho (ex: 1em, 16px, 2rem).</li>
+<li>font-weight: Define a espessura (ex: normal, bold, 500).</li>
+<li>font-style: Define o estilo (ex: normal, italic).</li>
+<li>line-height: Define o espaçamento entre linhas (ex: 1.5).</li>
+<li>color: Define a cor do texto (ex: #333, blue). </li></ul>
+<hr>
+<h2>3. Passo a Passo</h2>
+<ul><li>Crie seu HTML: Tenha elementos como &lt;h1&gt;, &lt;p~&gt;.&lt;/li&gt;
+<li>Crie um arquivo CSS: style.css.</li>
+<li>Link seu CSS: No &lt;head&gt; do HTML, adicione &lt;link rel="stylesheet" <li>href="style.css"&gt;.</li></ul>
+<h3>3.1 Estilize no CSS:</h3>
+
+body { <br>
+  font-family: 'Helvetica Neue', Arial, sans-serif; /* Fonte principal e fallbacks */ <br>
+  font-size: 16px; /* Tamanho padrão */ <br>
+  color: #333; /* Cor de texto padrão */ <br>
+  line-height: 1.6; /* Espaçamento entre linhas */ <br>
+}
+<br><br>
+h1 { <br>
+  font-family: 'Georgia', serif; /* Fonte diferente para títulos */
+  font-size: 2.5em; <br>
+  font-weight: bold; <br>
+  color: #000; <br>
+} <br><br>
+
+p { <br>
+  font-size: 1em; <br>
+  font-style: normal;<br>
+}
+<hr>
+<h2>4. Fontes Personalizadas (@font-face)</h2>
+<ul><li>Use @font-face no topo do CSS para carregar fontes externas (como do Google Fonts).</li>
+<li>Exemplo:</li></ul>
+<p>
+@font-face {  <br>        
+  font-family: 'MinhaFonte'; <br>                                
+  src: url('minhafonte.woff2') format('woff2'),
+       url('minhafonte.woff') format('woff'); <br>
+  font-weight: normal; <br>
+  font-style: normal; <br>
+} <br><br>
+
+/* Depois, use-a */
+h2 {<br>
+  font-family: 'MinhaFonte', sans-serif;<br>
+}
+</p>
+   </main>
+
+</body>
+
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelo de Caixas na Prática  (Parte 1)</title>
+    <style>
+        h1{
+            width: 300px; /*Se remover essa largura e aplicar um background-color, vai perceber que a largura sera de 100%*/
+            height: 300px;
+            /*background-color: lightgray; por padrão a caixa ocupa toda a largura da tela (100% do viewport)*/
+            background-color: lightgray; 
+            border-width: 10px; /*Largura da borda*/
+            border-style: solid; /*Estilo da borda*/
+            border-color: red; /*Cor da borda*/
+            /*Espaçamento interno em cima, em baixo, a esquerda e a direita todos com 10px*/
+             padding-top: 10px; 
+            padding-bottom: 10px;
+            padding-left: 10px;
+            padding-right: 10px;
+                       
+            /*Quando os valores forem iguais, podemos simplificar com padding: 10px;*/
+            
+        }
+
+        a{
+             border-width: 10px; 
+            border-style: groove; /*solid sera linha continua, dashed tracejado, dotted pontilhado, double linha dupla, groove margem 3d*/
+            border-color: red;
+              padding-top: 10px; 
+            padding-bottom: 10px;
+            padding-left: 10px;
+            padding-right: 10px;
+        }
+
+    </style>
+</head>
+
+<body>
+    <h1>Modelo de Caixas na Prática (Parte 1)</h1>
+    <p>
+        Parágrafos também são exemplos de box-level, mas os <a href="#">links são exemplos de caixas inline-level</a>. Vamos ver como tudo isso funciona.
+    </p>
+    
+    <p>Se inspeccionar a página e verificar em elements, vai perceber que exibirá uma caixa com todas as propriedades zeradas porque não definimos valores no CSS.</p>
+    <p>Mas, o user agent, por padrão, vai adicionar alguns valores conforme mostramos abaixo:
+    </p>
+    <p><strong>CSS adicionado pelo User Agent ao p</strong></p>
+    <p>
+        
+user agent stylesheet <br>
+p { <br>
+    display: block; <br>
+    margin-block-start: 1em; <br>
+    margin-block-end: 1em; <br>
+    margin-inline-start: 0px; <br>
+    margin-inline-end: 0px; <br>
+    unicode-bidi: isolate; <br>
+}
+    </p>
+
+    <p>Adicione uma largura (width: 300px;) e uma altura (height: 300px;) no style do head para o h1 e verifique o comportamento na tela. Mas, antes, aplica uma cor no fundo, pode ser background-color: red. Verique a inspecção do h1 na tela, vai perceber que já tem 300x300 na caixa do meio.</p>
+
+    <p>Também com o auxílio do mouse, pode aumentar ou diminuir a largura ou a altura do h1 a partir do devtools e verificar a variação da caixa. Isso é feito na zona de inspecção, clicando no valor da altura ou da largura e rolar o botão do mouse. Atenção que ao fazer isso, não está a mexer no arquivo original. De igual modo, também pode ligar e desligar as propriedades.</p>
+
+    <p>No css para o h1, adicione as seguintes propriedades e valores: <br>
+    
+            border-width: 10px; /*Largura da borda*/ <br>
+            border-style: solid; /*Estilo da borda para ficar sólida*/ <br>
+            border-color: darkgray; /*Cor da borda*/ <br>
+    </p>
+
+    <p>
+        Volte ao devtools e verifique se os valores da borda já reflectem na caixa.
+    </p>
+    <p>
+        Se clicar no a, vai perceber que na caixa do conteúdo estará auto x auto porque a âncora/link é um elemento inline, não quebra de linha. Adicione as seguintes propriedades e valores no css para o link: <br>
+   a{ <br>
+             border-width: 10px; <br>
+            border-style: dashed; /*Pontilhado*/<br>
+            border-color: red; <br>
+        }
+    </p>
+
+    <p>No css do h1, adicione espaçamento interno em cima, baixo, à esquerda e à direita de 10px: <br>
+     padding-top: 10px; /*Espaçamento interno em cima*/<br>
+            padding-bottom: 10px; /*Espaçamento interno em baixo*/<br>
+            padding-left: 10px; /*Espaçamento interno à esquerda*/<br>
+            padding-right: 10px; /*Espaçamento interno à direita*/.<br>
+            Podemos simplificar os 4 por padding: 10px.
+        </p>
+</body>
+
+</html>

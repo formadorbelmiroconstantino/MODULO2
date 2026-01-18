@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Famílias de fonte com CSS</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        p{
+            text-align: justify;
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <h1>Famílias de fonte com CSS</h1>
+
+        <p>Em CSS, as famílias de fontes definem o estilo das letras usando a propriedade font-family, que aceita uma
+            lista de fontes (ex: font-family: "Arial", sans-serif;), com o navegador usando a primeira disponível; as
+            categorias principais são Serif, Sans-serif, Monospace, Cursive e Fantasy, além de fontes personalizadas via
+            @font-face ou Google Fonts para garantir a exibição correta em diferentes sistemas, conforme as fontes da
+            W3Schools.</p>
+
+          <hr>
+          <h2>Fonte Padrão de um Site</h2>
+          <p>A fonte padrão (ou "default") em um site HTML, quando você não especifica um font-family via CSS, varia entre navegadores e sistemas operacionais, mas geralmente recai sobre fontes sans-serif (sem serifa) do sistema, como Arial, Helvetica, ou Verdana, ou, em sistemas mais antigos/configurações padrão, pode ser a Times New Roman para texto em geral. A recomendação é sempre usar uma pilha de fontes (ex: font-family: Arial, sans-serif;) para garantir consistência, pois o navegador usará a primeira que encontrar ou a genérica sans-serif se nenhuma estiver disponível. </p>
+<hr>
+          <h2>CSS Web Safe Font Combinations</h2>
+          <h3>O que é CSS Web Safe Font Combinations?</h3>
+          <p>CSS Web Safe Font Combinations (Combinações de Fontes Seguras para Web) são listas de fontes (stacks) definidas no CSS, usando a propriedade font-family, que incluem fontes pré-instaladas nos sistemas operacionais (como Arial, Verdana, Times New Roman) e uma família genérica (como sans-serif ou serif), garantindo que o texto do seu site apareça de forma consistente para a maioria dos usuários, mesmo que a fonte principal não esteja disponível, evitando distorções no design e melhorando a legibilidade e desempenho. </p>
+
+          <h3>Como Funcionam:</h3>
+<ul><li>Prioridade: O navegador tenta usar a primeira fonte da lista (font-family: "FontePrincipal", "FonteSecundária", sans-serif;). </li>
+ <li>Fallback (Recuo): Se a "FontePrincipal" não estiver instalada, ele tenta a "FonteSecundária". </li>
+ <li>Genérica: Se nenhuma das fontes específicas estiver disponível, ele usa a família genérica (sans-serif para fontes sem serifa, serif para fontes com serifa), que é um tipo de fonte padrão do sistema. </li></ul>
+<h3>Exemplo em CSS:</h3>
+    body {<br>
+  font-family: Arial, Helvetica, sans-serif; /* Tenta Arial, depois Helvetica, depois uma fonte sans-serif genérica */<br>
+}<br><br>
+
+h1 {<br>
+  font-family: Georgia, "Times New Roman", serif; /* Tenta Georgia, depois Times New Roman, depois uma fonte serif genérica */<br>
+}
+
+<h3>Por Que Usar:</h3>
+<ul><li>Consistência: Garante que seu design não quebre em diferentes dispositivos e navegadores.</li>
+<li>Performance: Não requer o download de arquivos de fontes externas, acelerando o carregamento da página.</li>
+<li>Acessibilidade: Melhora a leitura ao usar fontes legíveis e universais. </li></ul>
+<p>Fontes Comuns "Web Safe": Arial, Verdana, Tahoma, Trebuchet MS, Georgia, Times New Roman, Garamond, Courier New, Comic Sans MS (embora menos recomendada).</p>
+
+<p>Saiba mais em <a href="https://www.w3schools.com/cssref/css_websafe_fonts.php">w3schools.</a></p>
+
+        <hr>
+        <h2>Como Usar font-family</h2>
+       
+            <p>Use a propriedade font-family com nomes de fontes separados por vírgulas, seguidos por uma família
+                genérica (serif, sans-serif, etc.) como último recurso.</p>
+            <p>No CSS:</p>
+            p {
+            font-family: "Times New Roman", Times, serif; /* Tenta Times New Roman, depois Times, e por fim uma fonte
+            serif genérica */
+            }
+
+            h1 {
+            font-family: Arial, Helvetica, sans-serif; /* Tenta Arial, depois Helvetica, e por fim uma fonte sans-serif
+            genérica */
+            }
+            <P>Famílias de Fontes Padrão (Genéricas)
+                Estas são categorias amplas que o navegador usa se as fontes específicas não estiverem disponíveis.</P>
+
+            <ul><li>serif: Fontes com pequenos traços (serifas) nas extremidades das letras (Ex: Times New Roman, Georgia).</li>
+<li>sans-serif: Fontes sem serifas, mais limpas (Ex: Arial, Verdana, Helvetica).</li>
+<li>monospace: Fontes onde todos os caracteres têm a mesma largura (Ex: Courier New, Lucida Console).</li>
+<li>cursive: Fontes cursivas ou manuscritas (Ex: Brush Script MT, Lucida Handwriting).</li>
+<li>fantasy: Fontes decorativas e divertidas (Ex: Impact).</li></ul> 
+<hr>
+<h2>Fontes Personalizadas</h2>
+<p>Para usar fontes que não são padrão no sistema do usuário:</p>
+<ul><li>@font-face: Permite carregar arquivos de fontes (WOFF, TTF) diretamente no seu CSS, definindo um nome para elas.</li>
+<li>Google Fonts: Uma biblioteca vasta de fontes web gratuitas e otimizadas para uso em sites, basta vincular e usar o nome fornecido. </li></ul>
+<h3>Exemplo com Google Fonts</h3>
+<ol><li>Vá ao Google Fonts e escolha uma fonte (ex: Roboto).</li>
+<li>Copie o link de importação para o seu HTML (na seção <head>) ou use @import no seu CSS.</li>
+<li>Aplique a fonte no CSS:</li></ol>
+
+body {<br>
+  font-family: 'Roboto', sans-serif;<br>
+}
+
+    </main>
+
+</body>
+
+</html>

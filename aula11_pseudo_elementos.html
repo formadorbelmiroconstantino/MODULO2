@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo-Elementos</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        /*1. ::before e ::after (Adicionar Conteúdo)*/
+
+        /* CSS */
+.aviso::before {
+  content: "⚠️ "; /* Ícone antes do texto */
+  color: orange;
+}
+
+.citacao::before {
+  content: "❝"; /* Aspas de abertura */
+  font-size: 2em;
+  color: #888;
+  margin-right: 5px;
+}
+
+.citacao::after {
+  content: "❞"; /* Aspas de fechamento */
+  font-size: 2em;
+  color: #888;
+  margin-left: 5px;
+}
+
+/*2. ::first-letter e ::first-line (Formatar Texto)*/
+
+.paragrafo-inicial::first-letter {
+  font-size: 3em; /* Primeira letra maior */
+  color: #007bff;
+  float: left; /* Para envolver o texto */
+  margin-right: 10px;
+}
+
+.paragrafo-inicial::first-line {
+  font-weight: bold; /* Primeira linha em negrito */
+  color: #6d3a3a;
+}
+
+
+/*
+3. ::selection (Texto Selecionado)
+*/
+
+.texto-selecionavel::selection {
+  background-color: #00d0d0; /* Nova cor de fundo */
+  color: #fff; /* Nova cor do texto */
+}
+
+/* Para navegadores mais antigos */
+.texto-selecionavel::-moz-selection {
+  background-color: #00d0d0;
+  color: #fff;
+}
+
+
+/*
+4. ::marker (Marcadores de Lista)
+*/
+
+.lista-marcada li::marker {
+  color: crimson;
+  font-size: 1.2em;
+}
+
+    </style>
+</head>
+
+<body>
+    <h1>Pseudo-Elementos</h1>
+    <p>Pseudo-elementos em CSS (como ::before, ::after, ::first-line, ::first-letter, ::selection) permitem estilizar
+        partes "imaginárias" de um elemento HTML, adicionando conteúdo decorativo ou formatando partes específicas do
+        texto sem alterar o HTML original, sendo ideais para ícones, citações e realce de texto, usando :: para
+        pseudo-elementos e : para pseudo-classes.</p>
+
+    <h2>1. ::before e ::after (Adicionar Conteúdo)</h2>
+    <p>
+        Criam um filho virtual antes (::before) ou depois (::after) do conteúdo de um elemento. Necessitam da
+        propriedade content para funcionar, mesmo que vazia.
+    </p>
+    <p><strong>No HTML</strong></p>
+    <P>
+        &lt;p class="aviso"&gt;Este é um aviso importante.&lt;/p&gt; <br>
+        &lt;blockquote class="citacao"&gt; <br>
+        "O conhecimento é poder." <br>
+        &lt;/blockquote&gt;
+    </P>
+    <p><strong>No CSS</strong></p>
+<p>
+     <br>
+.aviso::before { <br>
+  content: "⚠️ "; /* Ícone antes do texto */ <br>
+  color: orange; <br>
+} <br>
+
+.citacao::before { <br>
+  content: "❝"; /* Aspas de abertura */ <br>
+  font-size: 2em; <br>
+  color: #888; <br>
+  margin-right: 5px; <br>
+} <br>
+
+.citacao::after { <br>
+  content: "❞"; /* Aspas de fechamento */ <br>
+  font-size: 2em; <br>
+  color: #888; <br>
+  margin-left: 5px; <br>
+}
+
+</p>
+
+    <p><strong>Resultado</strong></p>
+    <p class="aviso">Este é um aviso importante.</p>
+    <blockquote class="citacao">
+        "O conhecimento é poder."
+    </blockquote>
+
+    <hr>
+<h2>2. ::first-letter e ::first-line (Formatar Texto)</h2>
+<p>Estilizam a primeira letra ou a primeira linha de um bloco de texto, respectivamente. 
+
+ <p><strong>No HTML</strong></p>
+
+<p>
+
+&lt;p class="paragrafo-inicial"&gt; <br> 
+  Esta é a primeira linha de um parágrafo. O restante do texto continua normalmente, mas a primeira letra será grande e a primeira linha terá uma cor diferente. <br>
+&lt;/p&gt;
+
+</p>
+  <p><strong>No CSS</strong></p>
+
+<p>
+    /* CSS */ <br>
+.paragrafo-inicial::first-letter { <br>
+  font-size: 3em; /* Primeira letra maior */ <br>
+  color: #007bff; <br>
+  float: left; /* Para envolver o texto */ <br>
+  margin-right: 10px; <br>
+} <br>
+
+.paragrafo-inicial::first-line { <br>
+  font-weight: bold; /* Primeira linha em negrito */ <br>
+  color: #333; <br>
+}
+
+</p>
+   <p><strong>Resultado</strong></p>
+
+   <!-- HTML -->
+<p class="paragrafo-inicial">
+  Esta é a primeira linha de um parágrafo.<br> O restante do texto continua normalmente, mas a primeira letra será grande e a primeira linha terá uma cor diferente.
+</p>
+
+<hr>
+
+<h2>3. ::selection (Texto Selecionado)</h2>
+<p>
+Estiliza o trecho de texto que o usuário selecciona com o mouse.
+</p>
+
+ <p><strong>No HTML</strong></p>
+<p>
+&lt;p class="texto-selecionavel"&gt;
+  Selecione este texto para ver o efeito do pseudo-elemento ::selection, que muda a cor de fundo e a cor do texto selecionado.
+&lt;/p&gt;
+</p>
+ <p><strong>No CSS</strong></p>
+
+ <p>
+ 
+.texto-selecionavel::selection { <br>
+  background-color: #00d0d0; /* Nova cor de fundo */ <br>
+  color: #fff; /* Nova cor do texto */ <br>
+} <br>
+
+/* Para navegadores mais antigos */ <br>
+.texto-selecionavel::-moz-selection { <br>
+  background-color: #00d0d0; <br>
+  color: #fff; <br>
+}
+
+ </p>
+  <p><strong>Resultado</strong></p>
+  <!-- HTML -->
+<p class="texto-selecionavel">
+  Seleccione este texto para ver o efeito do pseudo-elemento ::selection, que muda a cor de fundo e a cor do texto seleccionado. Ao seleccionar esse texto, a cor ficará branca e o fundo terá um tom diferente.
+</p>
+
+<hr>
+<h2>4. ::marker (Marcadores de Lista)</h2>
+<p>Permite estilizar os marcadores (&lt;li&gt;, &lt;summary&gt;) de listas e detalhes. </p>
+
+      <p><strong>No HTML</strong></p>
+<p>
+
+&lt;ul class="lista-marcada"&gt; <br>
+  &lt;li>Item 1&lt;/li&gt; <br>
+  &lt;li>Item 2&lt;/li&gt; <br>
+&lt;/ul&gt; <br>
+
+</p>
+        <p><strong>No CSS</strong></p>
+<p>
+ 
+.lista-marcada li::marker { <br>
+  color: crimson; <br>
+  font-size: 1.2em; <br>
+}
+
+</p>
+          <p><strong>Resultado</strong></p>
+          <!-- HTML -->
+<ul class="lista-marcada">
+  <li>Item 1</li>
+  <li>Item 2</li>
+</ul>
+
+<h2>Diferença Chave:</h2>
+<ul><li>Pseudo-classe (:): Selecciona um estado do elemento (ex: :hover, :focus, :nth-child).</li>
+<li>Pseudo-elemento (::): Cria um elemento virtual ou estiliza partes específicas do conteúdo (ex: ::before, ::first-line). </li></ul>
+</body>
+
+</html>

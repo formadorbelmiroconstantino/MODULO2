@@ -1,0 +1,81 @@
+Curso de HTML5 e CSS3
+
+Para identar código no VS Code, use atalhos como Shift + Alt + F (Windows/Linux) ou Shift + Option + F (Mac) para formatar o documento inteiro ou trechos selecionados, ou use a Paleta de Comandos (Ctrl+Shift+P) e procure por "Format Document" para uma indentação automática e inteligente. Você também pode configurar o número de espaços por tabulação em File > Preferences > Settings. 
+
+Atalhos para indentação
+Formatar Documento/Seleção:
+	Windows/Linux: Shift + Alt + F
+	Mac: Shift + Option + F
+Mover Linhas (para cima/baixo):
+	Shift + Alt + ↓/↑ (copia e move a linha selecionada)
+Indentar/Outdentar Linhas:
+	Tab (para identar) ou Shift + Tab (para outdentar). 
+
+//////////////////////////////   AULAS   //////////////////////
+1. O que vamos aprender no módulo 02?
+
+2. Psicologia das Cores
+
+3. Representando Cores com CSS3
+
+4. Harmonia de cores
+
+5. Paleta de Cores para o Seu Site
+
+Exemplo de Paleta (com inspiração):
+Mocha Mousse: #A47864
+Verde Pistache: #C3E88D
+Amarelo Pastel: #F9F6C8
+
+
+6. Como capturar cores da tela?
+
+7. Como criar degradê com CSS?
+
+8. Criando um exemplo real
+
+9. Primeiros passos em Tipografia
+
+10. Anatomia do Tipo
+
+11. Famílias de fonte com CSS
+
+12. Tamanho de fonte e suas medidas
+
+13. Peso, estilo e shorthand font em CSS
+
+14. Usando Google Fonts em CSS
+
+15. Usando Fontes Externas Baixadas
+
+16. Capturando as Fontes Utilizadas em um Site
+
+17. Alinhamento de Textos com CSS
+
+18. Selectores Personalizados
+
+18.1 Utilizando o id com CSS
+18.2 Diferenças entre id e class
+
+19.  Modelo de Caixas: primeiros passos
+
+20. Modelo de Caixas na prática (Pt.1)
+21. Modelo de Caixas na prática (Pt.2)
+
+22. Grouping Tags em HTML5
+
+23. Sombra nas Caixas
+
+24. Caixas com Vértices Arredondados
+
+25. Desafio do Módulo 2
+
+26. Criando um projeto a partir do zero
+
+27. Mostrando o Projecto Pronto
+
+28. Planejando a Estrutura do seu Site
+
+29. Transformando o Layout em Código
+
+30. Organizando o conteúdo do site

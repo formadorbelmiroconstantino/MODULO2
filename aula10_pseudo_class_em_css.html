@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo-classes</title>
+    <style>
+        div{
+            display: inline-block; /*Posicionar as 3 divs na mesma linha.*/
+            background-color: lightblue;
+            border: 1px solid black;
+            text-align: center;
+            height: 200px;
+            width: 200px;
+        }
+/*As pseudo-classe está a ser aplicada no elemento div.*/
+        div:hover{
+cursor: pointer;
+background-color: aliceblue;
+border-radius: 10px;
+        }
+
+        a:link {
+  color: blue; /* Links não visitados */
+}
+
+a:visited {
+  color: purple; /* Links visitados */
+}
+
+a:hover {
+  color: red; /* Ao passar o mouse */
+  text-decoration: underline;
+}
+
+a:active {
+  color: orange; /* Quando clicado */
+}
+
+/*2. Estilizando Formulários (:checked, :disabled, :focus)
+
+Explicação: Estiliza o label quando a checkbox é marcada, muda a borda de um campo de texto quando ele recebe foco e desabilita um botão visualmente. 
+*/
+input[type="checkbox"]:checked + label {
+  font-weight: bold;
+  color: green;
+}
+
+input:focus {
+  border: 2px solid teal;
+}
+
+button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+/*3. Pseudo-classes Estruturais (:first-child, :nth-child, :not)
+*/
+li:first-child {
+  font-weight: bold;
+  color: brown;
+}
+
+li:nth-child(2) {
+  background-color: lightyellow;
+}
+
+p:not(:first-child) {
+  font-style: italic;
+}
+
+.container > span:only-child {
+  border: 1px solid blue;
+}
+
+/*
+4. Combinando com Pseudo-elementos (::before, ::after)
+HTML:
+*/
+
+.intro::before {
+  content: "► "; /* Adiciona um ícone antes */
+  color: red;
+}
+
+.intro::after {
+  content: " (Fim)"; /* Adiciona texto depois */
+  font-size: 0.8em;
+}
+
+
+    </style>
+</head>
+<body>
+    <h1>Pseudo-classes</h1>
+    <p>Pseudo-classes em CSS permitem estilizar elementos com base em estados ou características especiais (como :hover, :focus, :visited, :nth-child), usando um : antes do selector, e funcionam bem com HTML para criar interactividade e layouts dinâmicos, como mudar a cor de links ao passar o mouse ou estilizar o primeiro parágrafo de uma secção.</p>
+    <hr>
+    <div id="d1">01</div>
+      <div id="d2">02</div>
+        <div id="d3">03</div>
+        <hr>
+    <h3>Exemplos Práticos: HTML e CSS com Pseudo-classes</h3>
+<h3>1. Interactividade com Links (:link, :visited, :hover, :active)
+HTML:</h3>
+<p><strong>No HTML:</strong></p>
+&lt;a href="#"&gt;Link para o Google&lt;/a&gt; <br>
+&lt;a href="#"&gt;Outro Link&lt;/a&gt; 
+
+<p><strong>No CSS: </strong></p>
+a:link { <br>
+  color: blue; /* Links não visitados */ <br>
+} <br>
+
+a:visited { <br>
+  color: purple; /* Links visitados */ <br>
+} <br>
+
+a:hover { <br>
+  color: red; /* Ao passar o mouse */ <br>
+  text-decoration: underline;
+} <br>
+
+a:active { <br>
+  color: orange; /* Quando clicado */ <br>
+}
+<p><strong>Resultado: </strong></p>
+<p>
+<a href="#">Link para o Google</a> <br>
+<a href="#">Outro Link</a>
+</p>
+<p><strong>Explicação:</strong> Essas pseudo-classes mudam a cor do link dependendo se você já o visitou, se está com o mouse sobre ele ou se está activo (clicando).</p>
+
+<h3>2. Estilizando Formulários (:checked, :disabled, :focus)
+HTML:</h3>
+<p>
+<p><strong>No HTML: </strong></p>
+&lt;input type="checkbox" id="opt1"&gt; &lt;label for="opt1"&gt;Opção 1&lt;/label&gt;<br>
+&lt;input type="text" placeholder="Campo de Texto"&gt;</p>
+
+<p><strong>No CSS: </strong></p>
+input[type="checkbox"]:checked + label { <br>
+  font-weight: bold; <br>
+  color: green; <br>
+} <br>
+
+input:focus { <br>
+  border: 2px solid teal; <br>
+} <br>
+
+button:disabled { <br>
+  background-color: #ccc; <br>
+  cursor: not-allowed; <br>
+}
+
+<p><strong>Resultado:</strong></p>
+<input type="checkbox" id="opt1"> <label for="opt1">Opção 1</label><br>
+<input type="text" placeholder="Campo de Texto">
+
+<p><strong>Explicação:</strong> Estiliza o label quando a checkbox é marcada, muda a borda de um campo de texto quando ele recebe foco e desabilita um botão visualmente. </p>
+<hr>
+<h3>3. Pseudo-classes Estruturais (:first-child, :nth-child, :not)
+HTML:</h3>
+<p>
+
+    <p><strong>No HTML: </strong></p>
+&lt;ul&gt; <br>
+  &lt;li&gt;Item 1&lt;/li&gt; <br>
+  &lt;li&gt;Item 2&lt;/li&gt; <br>
+  &lt;li&gt;Item 3&lt;/li&gt; <br>
+&lt;/ul&gt; <br>
+&lt;p>Este é o primeiro parágrafo.&lt;/p&gt; <br>
+&lt;p>Este é o segundo parágrafo.&lt;/p&gt; <br>
+&lt;div class="container"&gt; <br>
+  &lt;span>Apenas um span&lt;/span&gt; <br>
+&lt;/div&gt;</p>
+<p><strong>No CSS: </strong></p>
+
+<p>
+    li:first-child { <br>
+  font-weight: bold; <br>
+  color: brown; <br>
+} <br>
+
+li:nth-child(2) { <br>
+  background-color: lightyellow; <br>
+} <br>
+
+p:not(:first-child) { <br>
+  font-style: italic; <br>
+} <br>
+
+.container > span:only-child { <br>
+  border: 1px solid blue; <br>
+}
+
+<p><strong>Resultado:</strong></p>
+<ul>
+  <li>Item 1</li>
+  <li>Item 2</li>
+  <li>Item 3</li>
+</ul>
+<p>Este é o primeiro parágrafo.</p>
+<p>Este é o segundo parágrafo.</p>
+<div class="container">
+  <span>Apenas um span</span>
+</div>
+
+<p><strong>Explicação:</strong> Coloca o primeiro li em negrito, destaca o segundo li com fundo amarelo, itálico nos parágrafos que não são o primeiro filho e borda no span que é o único filho da div. </p>
+</p>
+<hr>
+
+<h3>4. Combinando com Pseudo-elementos (::before, ::after)
+HTML:
+</h3>
+
+<p>&lt;p class="intro"&gt;Introdução ao CSS.&lt;/p&gt;</p>
+
+<p><strong>Resultado:</strong></p>
+<p class="intro">Introdução ao CSS.</p>
+
+<p><strong>No CSS: </strong></p>
+<p>
+    .intro::before { <br>
+  content: "► "; /* Adiciona um ícone antes */ <br>
+  color: red; <br>
+} <br>
+
+.intro::after { <br>
+  content: " (Fim)"; /* Adiciona texto depois */ <br>
+  font-size: 0.8em; <br>
+}
+</p>
+
+<p><strong>Explicação:</strong> Adiciona conteúdo dinâmico (texto ou ícones) antes e depois de um elemento, usando ::before e ::after para estilizar partes específicas do elemento, não o elemento em si. </p>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personalizando Lins</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        a{
+            color: red;
+            text-decoration: none;
+            font-weight: bold; /*Negritar os links*/
+        }
+
+        a:hover{
+            cursor: pointer;
+            color: black;
+            text-decoration: underline;
+        }
+/*Se os lins já foram clicados, significa que os sites ja foram visitados. Em caso positivo, as cores dos links ficarão verdes*/
+        a:visited{ 
+            color: green;
+        }
+/*Clica por cima do link com o botão esquerdo do mouse e não largue, verá que a cor ficou azul.*/
+        a:active{
+            color: blue; 
+        }
+
+
+    </style>
+</head>
+<body>
+    <h1>Personalizando Links</h1>
+
+    <ul>
+        <li><a href="https://www.github.com" target="_blank">Repositório GitHub</a></li>
+        <li><a href="https://www.youtube.com" target="_blank">Canal do YouTube</a></li>
+        <li><a href="https://www.itfocursos.co.ao" target="_blank">Site da ITFocursos</a></li>
+    </ul>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Capturando as Fontes Utilizadas em um Site</title>
+  <style>
+    @font-face {
+      /* Nome que você vai usar no CSS */
+      font-family: 'love';
+      /* Caminho para o arquivo */
+      src: url('fonts/love story ttf.ttf') format('truetype'),
+        /* Tipos de format()
+      src: url('minhafonte.woff2') format('woff2'), // 1. WOFF2 (mais moderno) 
+       url('minhafonte.woff') format('woff'),    //2. WOFF (amplamente suportado) 
+       url('minhafonte.ttf') format('truetype'),  //3. TTF (compatibilidade) 
+       url('minhafonte.otf') format('opentype'),// 4. OTF (compatibilidade) 
+       url('minhafonte.svg') format('svg');     
+     */
+
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      /*Font serifada*/
+    }
+
+    h1 {
+      font-family: 'Times New Roman', Times, serif;
+      /*Font não serifada*/
+      font-size: 3em;
+    }
+
+    h1 {
+      font-family: 'love';
+
+    }
+
+    p {
+      text-align: justify;
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <h1>Capturando as Fontes Utilizadas em um Site, Como Texto na Imagem</h1>
+
+    <p>Para capturar a fonte de uma imagem em um site, você pode usar ferramentas online como o WhatTheFont (que analisa a imagem) ou extensões de navegador como o WhatFont (para fontes já no site). O processo envolve salvar a imagem (se for texto dentro dela) ou usar a ferramenta diretamente no navegador para identificar o nome da fonte, cores e outras informações tipográficas, facilitando a replicação do design.</p>
+
+    <h2> 1. Para descobrir a fonte de um texto dentro de uma imagem (logotipo, banner):</h2>
+    <p>Salve a imagem: Clique com o botão direito na imagem e escolha "Salvar imagem como".
+Use um identificador de fonte: Acesse sites como WhatTheFont (MyFonts).
+Faça o upload da imagem: Carregue a imagem salva no site.
+Ajuste a selecção: A ferramenta identificará o texto e pedirá para você confirmar ou ajustar a área de corte.
+Confira os resultados: O site listará as fontes correspondentes, sejam gratuitas ou pagas, com links para compra. 
+    </p>
+
+    <p>Para capturar e identificar a fonte de uma imagem em um site usando o WhatFontIs (ou ferramentas similares como o WhatTheFont), você pode seguir estas etapas:</p>
+<h3>1. Capturando a Imagem</h3>
+<p>Como o site não consegue "ler" diretamente o texto dentro de uma imagem estática (como um logo ou banner) apenas passando o mouse, você precisa primeiro obter o arquivo da imagem: 
+<ul><li>Salvar a imagem: Clique com o botão direito na imagem no site e selecione "Salvar imagem como".</li>
+<li>Captura de tela: Se a imagem não puder ser salva, use uma ferramenta de captura (como Win + Shift + S no Windows) para tirar um print apenas da área que contém o texto.</li></ul> </p>
+<h3>2. Usando o WhatFontIs (via Site)</h3>
+<p><ol><li>Acesse o site oficial <a href="https://www.whatfontis.com/" target="_blank">WhatFontIs.com.</a></li>
+<li>Upload: Arraste o arquivo salvo ou cole a URL da imagem no campo indicado.</li>
+<li>Otimização: O site pode pedir para você separar os caracteres ou confirmar quais letras ele identificou na imagem para melhorar a precisão.</li>
+<li>Resultados: O sistema exibirá uma lista de fontes idênticas ou similares, indicando se são gratuitas ou comerciais. </li></ol></p>
+<h3>3. Alternativa: Extensão do Chrome</h3>
+<p>Se você deseja identificar fontes de texto editável (webfonts) diretamente no navegador, existe a extensão Font Identifier by WhatFontIs: 
+<ul><li>Instale a extensão na Chrome Web Store.</li>
+<li>Ao activá-la e passar o mouse sobre o texto, ela revela o nome da família, tamanho e cor. </li></ul></p>
+<h3>4. Dicas para Melhor Identificação:</h3>
+<ul><li>Qualidade: Use imagens com alta resolução e bom contraste entre o texto e o fundo.</li>
+<li>Orientação: Garanta que o texto na imagem esteja na horizontal.</li>
+<li>Ferramentas Similares: Se o WhatFontIs não encontrar, tente o <a href="https://www.myfonts.com/pt/pages/whatthefont" target="_blank">WhatTheFont (MyFonts)</a> ou o <a href="https://www.fontsquirrel.com/matcherator" target="_blank">Font Squirrel Matcherator</a>.</li></ul>
+  </main>
+
+</body>
+
+</html>

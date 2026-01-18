@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelo de Caixas na Prática - Grouping Tags em HTML5</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: rgb(184, 206, 194);
+            margin: 0;
+        }
+
+        header {
+
+            background-color: white;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        nav {
+            background-color: rgb(102, 102, 102);
+            padding: 3px;
+            /*A propriedade CSS box-shadow: 5px 3px 7px 1px rgba(0, 0, 0, 0.507); cria uma sombra para um elemento, onde 5px é o deslocamento horizontal (para a direita), 3px é o vertical (para baixo), 7px é o desfoque (blur), 1px é o raio de propagação (spread), e rgba(0, 0, 0, 0.507) define a cor (preto com 50.7% de opacidade/transparencia), resultando em uma sombra sutil e deslocada.*/
+            box-shadow: 5px 3px 7px 1px rgba(0, 0, 0, 0.507);
+
+        }
+
+        nav>a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            margin-right: 30px;
+        }
+
+        nav>a:hover {
+            text-decoration: underline;
+            color: aqua;
+        }
+
+        main {
+            background-color: white;
+            margin: 10px;
+            padding: 10px;
+        }
+
+        article {
+            background-color: lightgray;
+            padding: 5px;
+
+        }
+
+        article>aside {
+            background-color: rgb(188, 185, 185);
+            padding: 5px;
+
+        }
+
+        p {
+            text-align: justify;
+        }
+
+        p#autor {
+            text-align: center;
+        }
+
+        footer {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 4px;
+            margin: 0px;
+        }
+
+        footer>p {
+            margin: 0px;
+        }
+
+        .footer {
+            text-align: center;
+        }
+
+        /* Estilo para uma caixa com sombra suave */
+.minha-caixa {
+  width: 200px;
+  height: 100px;
+  background-color: white;
+  border: 1px solid #ccc;
+  /* Deslocamento X (direita), Y (baixo), Raio de Desfoque, Cor (preto com 30% opacidade) */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Estilo para uma caixa com sombra interna */
+.caixa-interna {
+  width: 200px;
+  height: 100px;
+  background-color: #f0f0f0;
+  /* Inset, Deslocamento X, Y, Raio de Desfoque, Cor */
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Meu Site - Sombras nas Caixas</h1>
+        <nav>
+            <a href="#">Link 1</a>
+            <a href="#">Link 2</a>
+            <a href="#">Link 3</a>
+            <a href="#">Link 4</a>
+            <a href="#">Link 5</a>
+        </nav>
+    </header>
+    <main>
+        <section id="assunto">
+            <p>Desenvolvido Responsivo</p>
+        </section>
+
+        <section id="noticias">
+            <article>
+                <aside>
+                    <h1>Notícias: Adicionando Sombras nas Caixas</h1>
+                    <p>Para adicionar sombra em caixas (elementos HTML) no CSS, use a propriedade box-shadow,
+                        especificando valores para deslocamento horizontal (X), vertical (Y), raio de desfoque (blur),
+                        raio de expansão (spread) e cor, podendo usar inset para sombras internas; múltiplos efeitos são
+                        separados por vírgulas. A sintaxe básica é box-shadow: [deslocamento-x] [deslocamento-y]
+                        [raio-desfoque] [raio-expansao] [cor];, sendo inset opcional. </p>
+
+                    <h2>Sintaxe e Valores</h2>
+                    <ul>
+                        <li>box-shadow: 10px 10px 8px 2px #888;: Sombra com deslocamento de 10px para direita, 10px para
+                            baixo, desfoque de 8px e expansão de 2px, na cor cinza.</li>
+                        <li>box-shadow: 5px 10px;: Apenas deslocamento horizontal e vertical, sem cor, desfoque ou
+                            expansão (cor padrão).</li>
+                        <li>box-shadow: 10px 10px 8px #888;: Deslocamento + desfoque (sem expansão).</li>
+                        <li>box-shadow: 5px 10px 8px 10px #888;: Deslocamento + desfoque + expansão. </li>
+                    </ul>
+
+                    <h2>Opções Avançadas</h2>
+                    <ul>
+                        <li>
+                            Sombra Interna (Inset): Adicione a palavra-chave inset para que a sombra apareça dentro da
+                            caixa, como se estivesse pressionada.
+                            <ul>
+                                <li>box-shadow: inset 5px 10px #888;.</li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <ul>
+                        <li>
+                            Múltiplas Sombras: Use vírgulas para separar múltiplas sombras no mesmo elemento, permitindo
+                            efeitos
+                            complexos.
+                            <ul>
+                                <li>box-shadow: 5px 5px blue, 10px 10px red;.</li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <ul>
+                        <li>
+                            Transparência (RGBA): Use rgba() para controlar a opacidade da cor da sombra, tornando-a
+                            mais sutil.
+                            <ul>
+                                <li>box-shadow: 1px 1px 15px -4px rgba(0,0,0,.46); (sombra sutil).
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </aside>
+            </article>
+
+            <article>
+                <p id="autor">Artigo escrito por Belmiro Constantino</p>
+            </article>
+        </section>
+    </main>
+    <footer>
+        <p class="footer">Site Desenvolvido pela ITFocursos</p>
+    </footer>
+
+
+</body>
+
+</html>

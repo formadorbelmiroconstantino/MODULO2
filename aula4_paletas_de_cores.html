@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paleta de Cores</title>
+</head>
+
+<body>
+    <h1>Paleta de Cores</h1>
+
+    <p>Para criar e gerenciar uma paleta de cores eficiente em CSS, a prática recomendada é o uso de Custom
+        Properties (variáveis CSS) dentro da pseudo-classe :root, permitindo consistência e fácil manutenção em todo o projecto.</p>
+
+    <h2>Conhecendo o Site https://color.adobe.com</h2>
+    <p><strong><a href="https://color.adobe.com">color.adobe.com</a></strong> é uma ferramenta online gratuita da Adobe
+        para criar, explorar e compartilhar temas de cores e gradientes, usando a teoria das cores para gerar paletas
+        harmoniosas, extrair cores de imagens e garantir acessibilidade, sincronizando tudo diretamente com as
+        bibliotecas da Creative Cloud para uso em apps como Photoshop e Illustrator. Serve para designers e criativos
+        encontrarem inspiração, construírem paletas profissionais e aplicarem cores de forma eficiente em seus projetos
+        digitais e impressos. </p>
+
+    <h2>Para que serve (Funcionalidades Principais):</h2>
+    <ol>
+        <li>Criação de Paletas (Roda de Cores): Usa a teoria das cores (análogas, tríades, complementares, etc.) para
+            criar paletas harmoniosas no disco de cores, ajustando tonalidade, saturação e brilho.</li>
+        <li>Extracção de Cores/Gradientes: Permite carregar uma imagem e extrair automaticamente uma paleta de cores coesa ou
+        um gradiente vibrante dela.</li>
+        <li>Exploração da Comunidade: Navegue por galerias de tendências e temas criados por outros usuários, filtrando por
+        humor, palavra-chave ou indústria.</li>
+        <li>Ferramentas de Acessibilidade: Simula daltonismo e outras condições para garantir que suas paletas sejam
+        inclusivas e funcionem para todos os públicos.</li>
+        <li>Integração com Creative Cloud: Paletas salvas são sincronizadas automaticamente e ficam disponíveis em todos os
+        seus aplicativos Adobe (Photoshop, Illustrator, etc.).</li>
+        <li>Criação de Gradientes: Ferramenta dedicada para criar e exportar gradientes de cores.</li>
+    </ol>
+
+    <h3>Em resumo, o Adobe Color é:</h3>
+    <ul><li>Um gerador de paletas de cores.</li>
+<li>Uma biblioteca de inspiração cromática.</li>
+<li>Uma ferramenta de harmonização de cores.</li>
+<li>Um recurso para garantir acessibilidade de cor.</li>
+<li>Uma ponte entre a inspiração e a aplicação em softwares de design. </li></ul>
+<hr>
+<h3>1. Criando Paleta de Cores do Color Adobe</h3>
+<p>
+    Para criar uma paleta no Adobe Color, acesse <a href="https://color.adobe.com/pt/" target="_blank">color.adobe.com/pt/</a> e use o Disco de Cores para ajustar cores e harmonias (análogas, monocromáticas, etc.), ou extraia paletas de imagens, salvando-as em sua biblioteca para usar em outros aplicativos Adobe ou para obter códigos hexadecimais e usá-los em qualquer projecto.
+</p>
+
+<h4>1.1. Usando o Disco de Cores (Criação Manual)</h4>
+<ul><li>Acesse: Vá em color.adobe.com/pt/create no seu navegador.</li>
+<li>Ajuste: No Disco de Cores, arraste os pontos para escolher as cores base.</li>
+<li>Harmonia: No painel esquerdo, selecione uma regra de harmonia (como Análoga, Monocromática, Tríade, etc.) para gerar combinações automáticas.</li>
+<li>Explore: Use a opção "Embaralhar" para ver variações ou adicione cores específicas.</li>
+<li>Salve/Use: Os códigos hexadecimais aparecem abaixo; salve sua paleta na Biblioteca Adobe ou copie os códigos para usar em outros programas. </li></ul>
+
+<h4>1.2. Extraindo de Imagens</h4>
+<ol><li>Acesse: No color.adobe.com/pt/ , vá para a aba "Extrair gradiente" ou arraste uma imagem para a área indicada.</li>
+<li>Ajuste: O Adobe Color extrairá uma paleta. Você pode mover os pontos na imagem ou ajustar as opções "Brilhante", "Suave", "Profundo", etc., para mudar os tons.</li>
+<li>Salve: Salve a paleta na sua biblioteca ou copie os códigos das cores. </li></ol>
+
+<hr>
+<p>Além do Adobe Color, também pode explorar o https://paletton.com e o https://coolors.co, com esse, só precisas dar espaço que ele vai alterando as cores.</p>
+<hr>
+    <h2>1. Como declarar a paleta no CSS</h2>
+    <p>A definição centralizada no :root garante que as cores possam ser reutilizadas e alteradas globalmente de forma instantânea.</p>
+    :root {
+        <br><br>
+  /* Tendências 2025: Tons terrosos e naturais */
+  --primary-color: #7B3F00;<br> /* Mocha Mousse (Cor do ano 2025) */
+  --accent-color: #93C572;<br>  /* Verde Pistache (Tendência Verão 2025) */
+  --bg-color: #FDF5E6;<br>      /* Off-white/Creme suave */
+  --text-color: #333333;<br><br>
+}<br><br>
+
+/* Aplicação */ <br><br>
+body {<br><br>
+  background-color: var(--bg-color);<br>
+  color: var(--text-color);<br><br>
+}
+
+    <hr>
+    
+    <h3 style="background-color: rgb(0, 225, 255);">2. Formatos Modernos de Cores</h3>
+<p>Além dos tradicionais HEX, RGB e HSL, novas especificações oferecem mais precisão visual:</p>
+<ul><li>OKLCH: O formato mais moderno (ex: oklch(60% 0.15 150)), que mantém a percepção de brilho constante entre diferentes matizes, ideal para acessibilidade.</li>
+<li>color-mix(): Permite misturar cores directamente no CSS sem precisar de ferramentas externas. </li></ul>
+
+<h3>3. Tendências de Cores para 2025</h3>
+<ul><li>As paletas para 2025 focam na conexão entre natureza e tecnologia: 
+Tons Principais: Mocha Mousse (marrom luxo), Verde Pistache e Amarelo Pastel (Despertar).</li>
+<li>Estilos: Uso de tons terrosos, neutros sofisticados e "cores do pôr do sol" (laranja e vermelho suave).</li></ul>
+</body>
+
+</html>

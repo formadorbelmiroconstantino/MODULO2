@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Como criar degradê/Gradiente com CSS?</title>
+    <style>
+         /*Configuracoes globais CSS
+         Se quiser dar um gradiente no body
+         *{
+            height: 100%;
+        }*/
+        .meu-elemento {
+            background-image: linear-gradient(direção, cor1, cor2, cor3);
+            width: 100%;
+            height: 40px;
+        }
+
+        .exemplo-linear {
+            background-image: linear-gradient(to right, blue, green);
+            width: 100%;
+            height: 40px;
+            /* Ou com ângulo */
+            /* background-image: linear-gradient(90deg, blue, green); */
+        }
+
+        .exemplo-radial {
+            background-image: radial-gradient(circle, yellow, orange, red);
+            width: 100%;
+            height: 40px;
+            /* Ou com posição */
+            /* background-image: radial-gradient(circle at center, yellow, orange, red); */
+        }
+
+        .conic {
+            background-image: conic-gradient(red, yellow, green, blue, red);
+            height: 200px;
+            border-radius: 50%;
+        }
+
+        .lin_grad_to_right{
+            background-image: linear-gradient(to right, white, blue);
+            width: 100%;
+            height: 40px;
+        }
+ .lin_grad_to_left{
+            background-image: linear-gradient(to left, white, blue);
+            width: 100%;
+            height: 40px;
+        }
+        .lin_grad_to_top{
+            background-image: linear-gradient(to top, white, blue);
+            width: 100%;
+            height: 40px;
+        }
+
+         .lin_grad_to_bottom{
+            background-image: linear-gradient(to bottom, white, blue);
+            width: 100%;
+            height: 40px;
+        }
+
+        .adobe_color{
+            background-image: linear-gradient(90deg, #0296F2, #A302F2);
+            width: 100%;
+            height: 40px;
+        }
+
+        .insta{
+            background-image: linear-gradient(to right, #FFFFFF, #FED06F, #D82E76, #B33592, #6249C5);
+            width: 100%;
+            height: 40px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Como criar degradê com CSS?</h1>
+
+    <p>
+        Para criar um degradê (gradiente) em CSS, use a propriedade background-image com a função linear-gradient() ou
+        com radial-gradient() ou ainda com conic-gradient(), especificando cores e, opcionalmente, a direcção ou ângulo.
+    </p>
+<hr>
+    <h2>1. Gradiente Linear (Mais Comum)</h2>
+
+    <p> A função linear-gradient() cria
+        transições lineares (de cima para baixo, diagonal, etc.).</p>
+
+    <p><strong>.meu-elemento { <br>
+        background-image: linear-gradient(direcção, cor1, cor2, cor3);<br>
+        }</strong>
+    </p>
+
+    <p class="meu-elemento">Exemplo de Gradiente Linear (Mais Comum)</p>
+    <ul>
+        <li>Direcção (Opcional): Define o sentido do gradiente.</li>
+        <ul>
+            <li>to right (esquerda para direita)</li>
+            <li>to bottom (de cima para baixo, padrão)</li>
+            <li>to top left (diagonal)</li>
+            <li>Ângulos: 45deg, 90deg, 180deg (equivalente a to top), etc...</li>
+        </ul>
+        <li>Cores: Separe as cores com vírgulas. Pode adicionar porcentagens para definir onde cada cor começa/termina
+            (ex: blue 0%, red 50%).</li>
+    </ul>
+
+    <h3>Exemplo: Gradiente de azul para verde, indo para a direita</h3>
+    .exemplo-linear {<br>
+    background-image: linear-gradient(to right, blue, green);<br>
+    /* Ou com ângulo */ <br>
+    /* background-image: linear-gradient(90deg, blue, green); */ <br>
+    }
+    <p class="exemplo-linear"></p>
+<hr>
+    <h2>2. Gradiente Radial</h2>
+    <p>A função radial-gradient() cria transições circulares,
+        controladas por porcentagens e posições das cores.</p>
+    .meu-elemento-radial { <br>
+    background-image: radial-gradient(forma at posição, cor1, cor2, cor3);<br>
+    }
+
+    <ul>
+        <li>Forma/Posição (Opcional): Define o centro e forma do círculo (ex: circle at center, ellipse at top left).
+        </li>
+        <li>Cores: Cores separadas por vírgulas. Porcentagens são úteis aqui para controlar o tamanho de cada faixa de
+            cor. </li>
+    </ul>
+
+    <h3>Exemplo: Gradiente radial do centro para fora</h3>
+    .exemplo-radial { <br>
+    background-image: radial-gradient(circle, yellow, orange, red); <br>
+    /* Ou com posição */ <br>
+    /* background-image: radial-gradient(circle at center, yellow, orange, red); */
+    }
+    <p class="exemplo-radial">Exemplo: Gradiente radial do centro para fora</p>
+<hr>
+    <h2>3. Degradê Cônico (Conic Gradient)</h2>
+    <p>As cores giram em torno de um ponto central (útil para gráficos de pizza ou efeitos de brilho). </p>
+
+    .conic { <br>
+    background: conic-gradient(#red, #yellow, #green, #blue, #red); <br>
+    height: 200px; <br>
+    border-radius: 50%; <br>
+    }
+
+    <p class="conic">Exemplo de Gradiente Cônico</p>
+
+    <h2>4. Dicas e Recursos</h2>
+    <ul>
+        <li>Múltiplas Cores: Adicione quantas cores quiser, separando-as por vírgulas. </li>
+        <li>A divisão é proporcional, ou você pode definir porcentagens para cada cor.
+            <ul><li>Color Stops: Você pode definir onde cada cor começa ou termina usando percentagens (ex: blue 20%, green 80%).</li></ul>
+        </li>
+        <li>Transparência: Use rgba() ou hsla() para incluir transparência nas cores.</li>
+        <li>Geradores de Gradiente: Use ferramentas online como o CSS Gradient para criar e copiar o código CSS
+            facilmente. </li>
+    </ul>
+
+    <hr>
+    <hr>
+    <h3>Mais Exemplos</h3>
+
+    <h4>Gradiente Linear para Direita</h4>
+    <p class="lin_grad_to_right"></p>
+<hr>
+     <h4>Gradiente Linear para Esquerda</h4>
+    <p class="lin_grad_to_left"></p>
+<hr>
+    <h4>Gradiente Linear para Cima</h4>
+    <p class="lin_grad_to_top"></p>
+<hr>
+     <h4>Gradiente Linear para Baixo</h4>
+    <p class="lin_grad_to_bottom"></p>
+<hr>
+    <h3>Vamos abrir o Adobe Color para criarmos gradientes mais bonitos, "robando as cores de lá"</h3>
+<hr>
+<p>Cores tiradas do Adobe Color</p>
+    <p class="adobe_color"></p>
+    <hr>
+<p>Cores tiradas do Adobe Color Por Meio da Logo do Instagram (No Adobe Color, escolha opção Extrair Gradiente, faça o upload da logo do Insta e utilize as cores no CSS)</p>
+    <p class="insta"></p>
+</body>
+
+</html>

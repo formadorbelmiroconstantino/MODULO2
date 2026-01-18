@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caixas com Vértices Arredondados</title>
+    <style>
+        .caixa-arredondada {
+            width: 150px;
+            height: 100px;
+            background-color: #f0f0f0;
+            border: 1px solid #ccc;
+            margin: 20px;
+            /* Aplica um raio de 10px a todos os cantos */
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: sans-serif;
+        }
+
+        .caixa-circular {
+            width: 100px;
+            height: 100px;
+            background-color: #4CAF50;
+            border-radius: 50%;
+            /* Transforma em um círculo */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-family: sans-serif;
+            margin: 20px;
+        }
+
+        .cantos-individuais {
+            width: 150px;
+            height: 100px;
+            background-color: #2196F3;
+            border: 1px solid #0D47A1;
+            margin: 20px;
+            /* Cantos diferentes */
+            border-top-left-radius: 20px;
+            border-bottom-right-radius: 30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-family: sans-serif;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Caixas com Vértices Arredondados</h1>
+    <p>Para criar caixas com vértices arredondados em HTML e CSS, use a propriedade border-radius no CSS, aplicando um
+        valor em pixels (ex: 5px) para um arredondamento suave ou 50% para cantos totalmente redondos (formando círculos
+        se for um quadrado), controlando cada canto individualmente com propriedades específicas como
+        border-top-left-radius. </p>
+    <hr>
+    <h2>Exemplos</h2>
+    <p><strong>No HTML</strong></p>
+
+    <p>
+        &lt;div class="caixa-arredondada"&gt; <br>
+        Cantos Suaves <br>
+        &lt;/div&gt; <br> <br>
+
+        &lt;div class="caixa-circular"&gt; <br>
+        Circular <br>
+        &lt;/div&gt; <br> <br>
+
+        &lt;div class="cantos-individuais"&gt; <br>
+        Cantos Específicos <br>
+        &lt;/div&gt; <br> <br>
+    </p>
+    <hr>
+    <p><strong>No CSS</strong></p>
+
+<p>
+    .caixa-arredondada { <br>
+            width: 150px; <br>
+            height: 100px; <br>
+            background-color: #f0f0f0; <br>
+            border: 1px solid #ccc; <br>
+            margin: 20px; <br>
+            /* Aplica um raio de 10px a todos os cantos */ <br>
+            border-radius: 10px; <br>
+            display: flex; <br>
+            justify-content: center; <br>
+            align-items: center; <br>
+            font-family: sans-serif; <br>
+        } <br> <br>
+
+        .caixa-circular { <br>
+            width: 100px; <br>
+            height: 100px; <br>
+            background-color: #4CAF50; <br>
+            border-radius: 50%; <br>
+            /* Transforma em um círculo */ <br>
+            display: flex; <br>
+            justify-content: center; <br>
+            align-items: center; <br>
+            color: white; <br>
+            font-family: sans-serif; <br>
+            margin: 20px; <br>
+        } <br> <br>
+
+        .cantos-individuais { <br>
+            width: 150px; <br>
+            height: 100px; <br>
+            background-color: #2196F3; <br>
+            border: 1px solid #0D47A1; <br>
+            margin: 20px; <br>
+            /* Cantos diferentes */ <br>
+            border-top-left-radius: 20px; <br>
+            border-bottom-right-radius: 30px; <br>
+            display: flex; <br>
+            justify-content: center; <br>
+            align-items: center; <br>
+            color: white; <br>
+            font-family: sans-serif; <br>
+        }
+</p>
+<hr>
+    <p><strong>Resultado:</strong></p>
+
+    <div class="caixa-arredondada">
+        Cantos Suaves
+    </div>
+
+    <div class="caixa-circular">
+        Circular
+    </div>
+
+    <div class="cantos-individuais">
+        Cantos Específicos
+    </div>
+    <hr>
+    <h2>Propriedades Chave</h2>
+    <ul>
+        <li>border-radius: valor;: Aplica o mesmo raio a todos os quatro cantos. Use 5px, 15px, etc..</li>
+        <li>border-radius: 50%;: Cria um círculo perfeito em elementos quadrados.</li>
+        <li>border-top-left-radius: valor;: Raio para o canto superior esquerdo.</li>
+        <li>border-top-right-radius: valor;: Raio para o canto superior direito.</li>
+        <li>border-bottom-left-radius: valor;: Raio para o canto inferior esquerdo.</li>
+        <li>border-bottom-right-radius: valor;: Raio para o canto inferior direito.</li>
+    </ul>
+</body>
+
+</html>

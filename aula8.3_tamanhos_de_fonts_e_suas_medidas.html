@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tamanho de fonte e suas medidas</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+
+            /*
+            Para o tamanho da font existem:width: 
+            Medidas absolutas
+            cm, mm, in, px, pt (as medidas do word) e pc, nao sao recomendados  cm, mm, in, pt e pc
+
+            Medidas relativas
+em, relativa ao tamanho actual da font, ex, altura x, rem, relativa a font que esta no body, vw, percentagem da largura da viewport, vh, relativa a altura da viewport e %.
+
+A W3SCHOOLS recomenda o uso do px e do em.
+            */
+            font-size: 16px; /*Tamanho padrao dos navegadores, geralmente igual a 1em*/
+        }
+        p{
+            text-align: justify;
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <h1>Tamanho de fonte e suas medidas</h1>
+
+        <p>No CSS, o tamanho da fonte (propriedade font-size) usa unidades como pixels (px) para absoluto, em (relativo ao elemento pai), rem (relativo à raiz <html>), porcentagens (%) e viewport units (vw/vh) para responsividade, além de palavras-chave (small, large) e unidades tipográficas como 'ex' e 'ch'. A escolha ideal depende do contexto: rem e em são ótimas para escalabilidade, px para controle preciso e vw/vh para layouts responsivos, sendo importante considerar acessibilidade ao definir o tamanho da fonte para legibilidade em diferentes dispositivos.</p>
+
+          <hr>
+          <h2>Unidades Comuns</h2>
+<ul><li>px (Pixels): Valor absoluto, fixo. Ex: font-size: 16px;.</li>
+<li>em: Relativo ao tamanho da fonte do elemento pai. Se o pai for 16px, 2em será 32px. Bom para escalar elementos internamente.</li>
+<li>rem (Root em): Relativo ao tamanho da fonte do elemento raiz (<html>), geralmente 16px por padrão. Ideal para dimensionamento consistente em todo o site.</li>
+<li>% (Porcentagem): Relativo ao tamanho da fonte do elemento pai. Ex: 50% é metade do tamanho do pai.</li>
+<li>vw (Viewport Width) / vh (Viewport Height): Relativo à largura ou altura da janela do navegador. 50vw é metade da largura da tela.</li>
+<li>Palavras-chave: small, medium, large, x-large, smaller, larger. </li></ul>
+<h3>Unidades Tipográficas</h3>
+<ul><li>ex: Relativo à altura-x (altura do caractere 'x') da fonte atual. Útil para ajustes finos.</li>
+<li>ch (Character Unit): Relativo à largura do caractere '0' (zero) da fonte atual. Bom para controlar a largura de caixas de texto. </li></ul>
+
+<h3>Exemplos Práticos</h3>
+
+body {<br>
+  font-size: 16px; /* Tamanho base padrão */<br>
+}<br>
+
+h1 {<br>
+  font-size: 2.5rem; /* 2.5 vezes o tamanho da fonte do &lt;html&gt; (ex: 40px) */<br>
+}<br>
+
+p {<br>
+  font-size: 1em; /* 1 vez o tamanho da fonte do elemento pai (body, neste caso 16px) */<br>
+}<br>
+
+.widget {<br>
+  font-size: 0.9em; /* 90% do tamanho da fonte do widget pai */<br>
+}<br>
+
+.titulo-responsivo {<br>
+  font-size: 4vw; /* 4% da largura da tela */<br>
+}
+
+    </main>
+
+</body>
+
+</html>

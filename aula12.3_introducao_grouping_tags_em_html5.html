@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelo de Caixas na Prática - Grouping Tags em HTML5</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+         background-color: rgb(184, 206, 194);
+         margin: 0;
+        }
+
+        header{
+     
+                background-color: white;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        main{
+            background-color: white;
+            margin: 10px;
+            padding: 10px;
+        }
+
+        article{
+            background-color: lightgray;
+            padding: 5px;
+             
+        }
+
+        article > aside{
+            background-color: rgb(188, 185, 185);
+            padding: 5px;
+         
+        }
+
+        p{
+            text-align: justify;
+        }
+
+        p#autor{
+              text-align: center;
+        }
+        footer{
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 1px;
+        }
+        .footer{
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Modelo de Caixas na Prática - Grouping Tags em HTML5</h1>
+    <p>
+        As grouping tags (ou elementos de agrupamento), especialmente em HTML5, referem-se a tags que organizam
+        semanticamente o conteúdo da página web em blocos lógicos, em vez de apenas visualmente. Isso melhora a
+        estrutura do documento, a acessibilidade e o SEO.
+    </p>
+
+    <p>
+        As principais tags de agrupamento semântico introduzidas ou enfatizadas no HTML5 incluem:
+    </p>
+
+    <ul>
+        <li>&lt;header&gt;: Define o cabeçalho de uma seção ou página, geralmente contendo títulos, logotipos ou links
+            de navegação.</li>
+        <li>&lt;nav&gt;: Define uma seção que contém links de navegação, como um menu principal.</li>
+        <li>&lt;main&gt;: Define o conteúdo principal e único de um documento, excluindo rodapés, cabeçalhos ou barras
+            laterais repetitivas.</li>
+        <li>&lt;section&gt;: Define uma seção temática de conteúdo, tipicamente com um título próprio.</li>
+        <li>&lt;article&gt;: Representa conteúdo independente e autossuficiente, como um post de blog, notícia ou
+            comentário de usuário, que faria sentido ser lido sozinho, fora do contexto do resto da página.</li>
+        <li>&lt;aside&gt;: Define conteúdo que está relacionado ao conteúdo circundante, mas que pode ser considerado
+            separado desse conteúdo (frequentemente usado para barras laterais ou blocos de citação).</li>
+        <li>&lt;footer&gt;: Define o rodapé de uma seção ou página, geralmente contendo informações de direitos
+            autorais, detalhes de contato ou links relacionados.
+        <li>&lt;p&gt;: Define um parágrafo de texto, agrupando frases em um bloco de texto coerente.</li>
+        <li>&lt;div&gt;: O elemento de divisão, embora não seja semanticamente específico como os listados acima, é a
+            tag de agrupamento mais versátil para agrupar outros elementos com o propósito de aplicar estilos CSS ou
+            manipular com JavaScript. Ele não adiciona significado semântico ao conteúdo. </li>
+    </ul>
+<p>
+    O uso dessas tags ajuda a criar páginas bem estruturadas e organizadas, o que é benéfico tanto para os desenvolvedores quanto para os motores de busca (crawlers). Você pode encontrar mais informações e exemplos na documentação oficial, como a do W3Schools sobre elementos semânticos. 
+</p>
+<h2>Estrutura do Meu Site</h2>
+<h3>No HTML</h3>
+  &lt;header&gt;
+        &lt;h1&gt;Meu Site&lt;/h1&gt;
+        &lt;nav&gt;
+            &lt;a href="#"&gt;Link 1&lt;/a&gt;
+            &lt;a href="#"&gt;Link 2&lt;/a&gt;
+            &lt;a href="#"&gt;Link 3&lt;/a&gt;
+            &lt;a href="#"&gt;Link 4&lt;/a&gt;
+            &lt;a href="#"&gt;Link 5&lt;/a&gt;
+        &lt;/nav&gt;
+    &lt;/header&gt;
+    &lt;main&gt;
+        &lt;section id="assunto"&gt;
+
+        &lt;/section&gt;
+
+        &lt;section id="noticias"&gt;
+            &lt;article&gt;
+                &lt;aside&gt;
+                    &lt;h1>Notícias Sobre a ITFocursos&lt;/h1&gt;
+                    &lt;p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa esse animi, ducimus ut porro
+                        doloribus saepe tempore voluptate voluptas illum, placeat natus fugit, illo eos quaerat sapiente
+                        culpa id. Ut?&lt;/p&gt;
+                &lt;/aside&gt;
+            &lt;/article&gt;
+
+            &lt;article&gt;
+                &lt;p&gt;Artigo escrito por Belmiro Constantino&lt;/p&gt;
+            &lt;/article&gt;
+        &lt;/section&gt;
+    &lt;/main&gt;
+    &lt;footer&gt;
+        &lt;p&gt;Site Desenvolvido pela ITFocursos&lt;/p&gt;
+    &lt;/footer&gt;
+
+<h3>No CSS</h3>
+
+<p>
+    body { <br>
+            font-family: Arial, Helvetica, sans-serif; <br>
+            background-color: dimgray; <br>
+        } <br>
+
+        header{ <br>
+            background-color: white; <br>
+            padding: 10px; <br>
+            margin: 10px; <br>
+        }
+</p>
+    <p><strong>Resultado:</strong></p>
+    <header>
+        <h1>Meu Site</h1>
+        <nav>
+            <a href="#">Link 1</a>
+            <a href="#">Link 2</a>
+            <a href="#">Link 3</a>
+            <a href="#">Link 4</a>
+            <a href="#">Link 5</a>
+        </nav>
+    </header>
+    <main>
+        <section id="assunto">
+
+        </section>
+
+        <section id="noticias">
+            <article>
+                <aside>
+                    <h1>Notícias Sobre a ITFocursos</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa esse animi, ducimus ut porro
+                        doloribus saepe tempore voluptate voluptas illum, placeat natus fugit, illo eos quaerat sapiente
+                        culpa id. Ut?</p>
+                </aside>
+            </article>
+
+            <article>
+                <p id="autor">Artigo escrito por Belmiro Constantino</p>
+            </article>
+        </section>
+    </main>
+    <footer>
+        <p class="footer">Site Desenvolvido pela ITFocursos</p>
+    </footer>
+
+
+</body>
+</html>

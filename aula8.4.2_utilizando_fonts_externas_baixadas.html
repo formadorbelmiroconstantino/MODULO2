@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Utilizando Fontes Externas Baixadas em css</title>
+  <style>
+    @font-face {
+      /* Nome que você vai usar no CSS */
+      font-family: 'love';
+      /* Caminho para o arquivo */
+      src: url('fonts/love story ttf.ttf') format('truetype'),
+      /* Tipos de format()
+      src: url('minhafonte.woff2') format('woff2'), // 1. WOFF2 (mais moderno) 
+       url('minhafonte.woff') format('woff'),    //2. WOFF (amplamente suportado) 
+       url('minhafonte.ttf') format('truetype'),  //3. TTF (compatibilidade) 
+       url('minhafonte.otf') format('opentype'),// 4. OTF (compatibilidade) 
+       url('minhafonte.svg') format('svg');     
+     */ 
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      /*Font serifada*/
+    }
+
+    h1 {
+      font-family: 'Times New Roman', Times, serif;
+      /*Font não serifada*/
+      font-size: 3em;
+    }
+
+    h1 {
+      font-family: 'love';
+
+    }
+
+    p {
+      text-align: justify;
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <h1>Utilizando Fontes Externas Baixadas em css</h1>
+
+    <p>Para usar fontes externas baixadas em CSS, use a regra @font-face, definindo um nome para a fonte e o caminho do
+      arquivo (.ttf, .woff, etc.) no atributo src, e depois aplique esse nome com font-family aos elementos desejados no
+      seu CSS, sendo o Google Fonts a forma mais recomendada para fontes web por ser mais rápida e segura.</p>
+
+    <h2>1. Usando @font-face para Fontes Baixadas Localmente</h2>
+    <p>/* No seu arquivo CSS (ex: styles.css) */ <br>
+      @font-face { <br>
+      font-family: 'MinhaFonteCustom'; /* Nome que você vai usar no CSS */ <br>
+      src: url('fonts/MinhaFonte-Regular.woff2') format('woff2'), /* Caminho para o arquivo */ <br>
+      url('fonts/MinhaFonte-Regular.ttf') format('truetype'); /* Outros formatos, se houver */ <br>
+      font-weight: normal; /* Peso da fonte */ <br>
+      font-style: normal; /* Estilo da fonte */ <br>
+      } <br>
+
+      /* Aplicação da fonte */ <br>
+      body { <br>
+      font-family: 'MinhaFonteCustom', sans-serif; /* Usa a fonte e fallback */ <br>
+      }
+    </p>
+<hr>
+
+<p>Para usar fontes externas com @font-face em CSS, você precisa de vários formatos para compatibilidade: os mais importantes e modernos são WOFF2 (melhor compactação) e WOFF, seguidos por TTF/OTF (TrueType/OpenType) para navegadores mais antigos, e SVG (menos comum hoje) para navegadores muito antigos, usando a propriedade src para listar as URLs dos arquivos, priorizando WOFF2 e WOFF para melhor desempenho.</p>
+
+<h3>1.2. Formatos Recomendados e Ordem no src:</h3>
+<ol><li>WOFF2 (.woff2): O mais eficiente para a web, oferece melhor compactação. Deve vir primeiro para navegadores modernos.</li>
+<li>WOFF (.woff): Amplamente suportado e recomendado, com boa compressão.
+<li>TTF/OTF (.ttf, .otf): Formatos TrueType e OpenType, bons para compatibilidade com navegadores mais antigos, como o Internet Explorer.</li>
+<li>SVG (.svg): Formato vetorial, útil para navegadores muito antigos (como Safari mais antigos). </li></ol>
+<p>Exemplo de @font-face no CSS: <br>
+
+@font-face { <br>
+  font-family: 'MinhaFonteCustomizada'; /* Nome que você dará à fonte */ <br>
+  src: url('minhafonte.woff2') format('woff2'), /* 1. WOFF2 (mais moderno) */ <br>
+       url('minhafonte.woff') format('woff'),   /* 2. WOFF (amplamente suportado) */ <br>
+       url('minhafonte.ttf') format('truetype'), /* 3. TTF (compatibilidade) */ <br>
+       url('minhafonte.otf') format('opentype'), /* 3. OTF (compatibilidade) */ <br>
+       url('minhafonte.svg') format('svg');     /* 4. SVG (muito antigo) */ <br>
+  font-weight: normal; <br>
+  font-style: normal; <br>
+}
+
+/* Depois, você usa a fonte como qualquer outra */ <br>
+body { <br>
+  font-family: 'MinhaFonteCustomizada', sans-serif; <br>
+}
+</p>
+
+<h4>1.2.1. Por que usar vários formatos?</h4>
+<p>Navegadores diferentes suportam formatos diferentes. Ao listar vários no src, você garante que cada navegador carregue a versão mais otimizada que ele entende, oferecendo uma experiência consistente e de alta performance.</p> 
+
+<hr>
+    <h2>Sites para Baixar Fonts</h2>
+
+    <p>O site <a href="https://www.dafont.com" target="_blank">DaFont</a> é um vasto arquivo de fontes gratuitas para
+      download, usado por designers e utilizadores/usuários comuns para encontrar tipos de letra únicos para diversos
+      projectos, organizados por categorias como ficção científica, gótico, manuscrito, etc., permitindo buscas por
+      estilo e pré-visualização com o próprio texto do usuário, mas é crucial verificar a licença de uso (pessoal ou
+      comercial) antes de usar. </p>
+    <p><strong>Observação</strong>Ao escolher as fontes, tem cuidado porque muitas delas não permitem a utilização de
+      caracteres especiais.</p>
+
+    <h3>Para que serve:</h3>
+    <ul>
+      <li>Explorar e Baixar Fontes: Oferece uma enorme biblioteca de fontes para baixar gratuitamente.</li>
+      <li>Projectos Pessoais: Ótimo para personalizar documentos, apresentações e trabalhos escolares sem custo.</li>
+      <li>Inspiração: Ajuda a encontrar ideias tipográficas e estilos diferentes para marcas ou criações.</li>
+      <li>Pré-visualização: Permite digitar um texto para ver como ele fica em cada fonte antes de baixar, facilitando a
+        escolha. </li>
+    </ul>
+    <h3>Pontos importantes:</h3>
+    <ul>
+      <li>Licenças: A maioria das fontes é gratuita apenas para uso pessoal. Para projetos comerciais (que geram lucro),
+        é preciso verificar a licença e, muitas vezes, comprar uma versão paga ou usar o filtro "100% grátis" para
+        segurança.</li>
+      <li>Organização: As fontes são classificadas por estilos (Aventura, Terror, Retro, etc.) e você pode pesquisar por
+        nome ou autor.</li>
+      <li>Instalação: Após baixar, o processo é simples, geralmente clicando com o botão direito e selecionando
+        "Instalar" no Windows ou dando duplo clique no Mac.</li>
+    </ul>
+    <p>Em resumo, o DaFont é uma ferramenta essencial para quem busca variedade e criatividade em tipografia, com a
+      ressalva de sempre se atentar à licença de uso para evitar problemas legais em projetos comerciais.</p>
+
+    <hr>
+    <h4>Título 1</h4>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod corrupti laborum eveniet perspiciatis
+      necessitatibus, suscipit quis consequatur illum ratione aliquid quia, explicabo cumque dolore recusandae earum
+      dolorum quae labore voluptate?
+    </p>
+  </main>
+
+</body>
+
+</html>

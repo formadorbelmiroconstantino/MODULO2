@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selectores Personalizados</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1 id="principal">Diferenças entre class e id</h1>
+    <p>A principal diferença é que id é único por página, para identificar um elemento específico (usado com #), enquanto class pode ser usada em múltiplos elementos para aplicar o mesmo estilo ou comportamento (usado com .). Use class para grupos de elementos com características semelhantes (botões, títulos, etc.) e id para um único elemento que precisa de uma identificação exclusiva, como o cabeçalho principal ou um rodapé. </p>
+   <h2>class</h2>
+<ul><li>Reutilizável: Um nome de classe pode ser aplicado a vários elementos na mesma página (ex: class="botao" em vários botões).</li>
+<li>Múltiplas classes: Um único elemento pode ter várias classes (ex: class="botao destaque").</li>
+<li>Uso: Para estilos e funcionalidades que se aplicam a um grupo de elementos (parágrafos, imagens, itens de lista).</li>
+<li>CSS: Seletor de ponto (.nome-da-classe).</li></ul> 
+<h2>id</h2>
+<ul><li>Único: Cada id deve ser exclusivo na página, não pode haver dois elementos com o mesmo id.</li>
+<li>Uso: Para identificar um único elemento principal ou um ponto específico para scripts (ex: id="cabecalho").</li>
+<li>CSS: Selector de cerquilha (#nome-do-id). </li></ul>
+
+ <table border="1">
+                    <thead>
+                        <tr>
+                            <th>Característica </th>
+                            <th>id</th>
+                             <th>class</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Unicidade</td>
+                            <td>Único por página</td>
+                            <td>Pode ser repetido</td>
+                        </tr>
+                        <tr>
+                            <td>Múltiplas Definições</td>
+                            <td>Não</td>
+                            <td>Sim (em um elemento)</td>
+                        </tr>
+                        <tr>
+                            <td>Selector CSS</td>
+                            <td># (cerquilha)</td>
+                            <td>. (ponto)</td>
+                        </tr>
+                        <tr>
+                            <td>Melhor para</td>
+                            <td>Elementos únicos (cabeçalho)</td>
+                            <td>Grupos de elementos (botões)</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="3">Normalmente, utiliza-se o class em CSS e o id em JS.</td>
+                        </tr>
+                    </tfoot>
+                </table>
+
+                <hr>
+
+                <h1 class="site">Criando Site com HTM e CSS</h1>
+
+    <h1>Aprendendo HTML</h1>
+    <h2 class="basico destaque">HTML Básico - Utilizamos duas classes para o CSS, separamo-las por espaço.</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Facilis culpa animi quo, veritatis ab error sed
+        adipisci sequi fugit repellat est quidem, et saepe quos ducimus ipsa autem porro maiores.</p>
+    
+         <h2 class="intermediario">HTML Intermediário</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Facilis culpa animi quo, veritatis ab error sed
+        adipisci sequi fugit repellat est quidem, et saepe quos ducimus ipsa autem porro maiores.</p>
+
+    <h2 class="avancasdo">HTML Avançado</h2>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptatum quos dolorum rerum in dolore sapiente alias
+        numquam qui harum et! Porro illo error dolor molestiae officiis molestias magni libero dicta!
+    </p>
+<hr>
+    <h1>Aprendendo CSS</h1>
+       <h2 class="basico">CSS Básico</h2>
+       <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellendus et earum enim optio, quibusdam laudantium officia asperiores numquam porro magnam minus eaque laborum libero dolorem, commodi, perspiciatis inventore unde quidem!
+
+       </p>
+
+          <h2 class="avancasdo">CSS Avançado</h2>
+          <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quam minima quos omnis quisquam mollitia laborum debitis perferendis eum tempore, saepe commodi praesentium dolorem quod aliquid distinctio minus itaque porro nobis?
+          </p>
+
+</body>
+
+</html>

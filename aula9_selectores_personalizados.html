@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selectores Personalizados</title>
+</head>
+
+<body>
+    <h1>Selectores Personalizados</h1>
+    <p>Seletores personalizados em CSS permitem estilizar elementos HTML com alta precisão, indo além de tags, classes e
+        IDs, usando pseudo-classes (como :hover, :focus, :nth-child(), :not()), pseudo-elementos (como ::before,
+        ::after, ::selection) e seletores de atributo (como [type="text"], [href^="https"]) para selecionar elementos
+        com base em seus estados, atributos, posição na árvore DOM ou até mesmo partes específicas de um elemento,
+        criando designs dinâmicos e semânticos.
+    </p>
+
+    <h2>Tipos de Selectores Personalizados</h2>
+<ul><li>Selectores de Atributo: Estilizam elementos com base na presença ou valor de seus atributos HTML.</li>
+<ul><li>[lang="en"]: Seleciona elementos com lang="en".</li>
+<li>[href^="https"]: Seleciona elementos cujo href começa com "https".</li>
+<li>[class~="valor"]: Seleciona elementos com uma classe que contém a palavra "valor".</li></ul> </li></ul>
+<hr>
+<h2>Pseudo-classes: Seleccionam elementos em um estado específico ou com base em sua posição.</h2>
+<ul><li>:hover, :focus, :active: Para interacções do utilizador/usuário.</li>
+<li>:nth-child(n)/:nth-of-type(n): Selecciona o n-ésimo filho ou tipo de filho.</li>
+<li>:empty: Elemento vazio.</li>
+<li>:not(seletor): Elementos que não correspondem ao seletor.</li>
+<li>:checked, :enabled, :disabled: Para formulários. </li></ul>
+<hr>
+
+<h2>Pseudo-elementos: Estilizam partes específicas de um elemento ou inserem conteúdo.</h2>
+<ul><li>::before, ::after: Insere conteúdo antes ou depois do conteúdo do elemento.</li>
+<li>::first-line, ::first-letter: Estiliza a primeira linha/letra.</li>
+<li>::selection: Estiliza o texto selecionado pelo usuário.</li></ul>
+<h2>Selectores de Combinadores: Seleccionam elementos com base no relacionamento entre eles (descendentes, filhos, irmãos).</h2>
+<ul><li>E F: Descendentes (qualquer F dentro de E).</li>
+<li>E > F: Filhos diretos (qualquer F imediatamente dentro de E).</li>
+<li>E + F: Irmão adjacente (o F que vem logo após o E).</li>
+<li>E ~ F: Irmãos gerais (qualquer F que venha após o E). </li></ul>
+
+<h2>Como Usar</h2>
+<p>Combine esses selectores para criar regras poderosas. Por exemplo, para estilizar o primeiro link dentro de um parágrafo (mas não outros links): p > a:first-child ou, para estilizar um campo de texto que não está vazio, input[type="text"]:not(:empty).</p>
+
+</body>
+
+</html>

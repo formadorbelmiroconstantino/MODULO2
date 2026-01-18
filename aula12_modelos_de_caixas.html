@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introdução ao Modelo de Caixas (BoxModel)</title>
+    <style>
+        .caixa-exemplo {
+  width: 300px;         /* Largura do conteúdo */
+  padding: 20px;        /* Espaço interno */
+  border: 4px solid;    /* Borda sólida de 5px */
+  margin: 30px;         /* Espaço externo de 30px */
+  background-color: lightblue;
+  box-sizing: border-box; /* Garante que largura inclua padding e borda */
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse; /*Deixar uma border simple*/
+}
+
+th{
+    background-color: blanchedalmond;
+    color: #331f19;
+    padding: 1rem;
+}
+
+td{
+    color: #331f19;
+    padding: 1rem;
+    text-align: center;
+}
+
+tfoot td{
+    text-align: left;
+    background-color: #000;
+    color: #F4F0EA;
+}
+
+a{
+    color: red;
+}
+
+a:hover{
+    color: white;
+}
+    </style>
+</head>
+
+<body>
+    <h1>Introdução ao Modelo de Caixas (BoxModel)</h1>
+    <p>
+        O Modelo de Caixa (Box Model) é a base fundamental do design web com CSS em 2026. Ele dita que cada elemento
+        HTML é tratado como uma caixa retangular.
+    </p>
+
+    <h2>Componentes do Box Model</h2>
+    <p>Uma caixa CSS é composta por quatro camadas concêntricas:</p>
+    <ol>
+        <li>Conteúdo (Content): A área onde textos ou imagens aparecem (definida por width e height).</li>
+        <li>Preenchimento (Padding): Espaço interno entre o conteúdo e a borda.</li>
+        <li>Borda (Border): Linha que envolve o conteúdo e o padding.</li>
+        <li>Margem (Margin): Espaço externo que separa a caixa de outros elementos. </li>
+    </ol>
+    <h2>Exemplo Prático de Código</h2>
+    <p>Para criar uma caixa básica, utilize um elemento &lt;div&gt; e estilize-o no CSS:</p>
+
+    <p><strong>No HTML</strong></p>
+    <p>
+    &lt;div class="caixa-exemplo"&gt;
+        Olá, este é o conteúdo da minha caixa!
+    &lt;/div&gt;
+    </p>
+    <p><strong>No CSS</strong></p>
+
+<p>
+    .caixa-exemplo { <br>
+  width: 300px;         /* Largura do conteúdo */ <br>
+  padding: 20px;        /* Espaço interno */ <br>
+  border: 5px solid;    /* Borda sólida de 5px */ <br>
+  margin: 30px;         /* Espaço externo de 30px */ <br>
+  background-color: lightblue; <br>
+  box-sizing: border-box; /* Garante que largura inclua padding e borda */ <br>
+}
+
+</p>
+    <p><strong>Resultado</strong></p>
+
+    <div class="caixa-exemplo">
+  Olá, este é o conteúdo da minha caixa!
+</div>
+
+<h3>Dica Crucial: Box-Sizing</h3>
+<p>Por padrão, o navegador soma o padding e a borda à largura definida, o que pode "quebrar" seu layout. Em 2026, a prática recomendada em sites como a MDN Web Docs é usar box-sizing: border-box, que mantém o tamanho final da caixa exatamente como o definido no width. </p>
+<p>Para aprofundar seus estudos, você pode consultar  <a href="https://www.w3schools.com/css/css_boxmodel.ASP" target="_blank">o tutorial de Box Model da W3Schools</a> ou os guias detalhados do <a href="https://web.dev/learn/css/box-model?hl=pt-br" target="_blank">web.dev</a>.</p> 
+
+<hr>
+<h2>Block-level e Inline</h2>
+<p>No CSS, o comportamento de como as caixas são exibidas na página depende do seu tipo de exibição (display). Em 2026, os conceitos fundamentais de block-level e inline continuam sendo a base do fluxo normal de documentos web.</p>
+
+<h3>1. Caixas de Nível de Bloco (Block-level)</h3>
+<p>As caixas de bloco são elementos que estruturam o layout principal da página. </p>
+<ul><li>Comportamento: Sempre começam em uma nova linha e ocupam toda a largura disponível de seu elemento pai.</li>
+<li>Dimensões: Aceitam propriedades de largura (width) e altura (height).</li>
+<li>Exemplos comuns: &lt;div&gt;, &lt;h1&gt; a &lt;h6&gt;, &lt;p&gt;, &lt;ul&gt;, &lt;section&gt; e &lt;header&gt;.</li></ul>
+<hr>
+<h3>2. Caixas de Nível Inline (Inline-level)</h3>
+<p>As caixas inline fluem junto com o conteúdo, como palavras dentro de um parágrafo. </p>
+<ul><li>Comportamento: Não começam em uma nova linha e ocupam apenas a largura necessária para o seu conteúdo.</li>
+<li>Dimensões: Não aceitam width ou height definidos manualmente; o tamanho é determinado pelo conteúdo.</li>
+<li>Espaçamento: Margens e preenchimentos (padding) laterais funcionam, mas margens superiores e inferiores não afastam outros elementos na vertical.</li>
+<li>Exemplos comuns: &lt;span&gt;, &lt;a&gt;, &lt;strong&gt;, &lt;em&gt; e &lt;img&gt;</li></ul>
+
+<h3>O Meio-Termo: Inline-Block</h3>
+<p>Se você precisa que um elemento fique na mesma linha (como um inline), mas deseja definir largura e altura (como um bloco), utiliza-se o display: inline-block.</p> 
+<ul><li>Vantagem: Permite aplicar margens e preenchimentos em todos os lados de forma eficaz sem quebrar a linha de texto.</li></ul>
+
+<h3>Resumo Comparativo</h3>
+
+<table border="1">
+                    <thead>
+                        <tr>
+                            <th>Característica </th>
+                            <th>Block-level</th>
+                             <th>Inline</th>
+                             <th>Inline-block</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Nova linha?</td>
+                            <td>Sim</td>
+                            <td>Não</td>
+                            <td>Não</td>
+                        </tr>
+                        <tr>
+                            <td>Largura</td>
+                            <td>Ocupa 100% do pai</td>
+                            <td>Apenas o conteúdo</td>
+                              <td>Apenas o conteúdo (ajustável)</td>
+                        </tr>
+                        <tr>
+                            <td>Aceita Width/Height?</td>
+                            <td>Sim</td>
+                            <td>Não</td>
+                            <td>Sim</td>
+                        </tr>
+                        <tr>
+                            <td>Uso Principal</td>
+                            <td>Estrutura e secções</td>
+                            <td>Formatação de texto</td>
+                            <td>Botões e itens de galeria</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="4">Para visualizar essas diferenças na prática, você pode usar as ferramentas de desenvolvedor do navegador (F12) ou consultar guias visuais no <a href="https://web.dev/learn/css/box-model?hl=pt" target="_blank">web.dev</a>  e na <a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS/Reference/Properties/display" target="_blank"> MDN Web Docs</a>.</td>
+                        </tr>
+                    </tfoot>
+                </table>
+</body>
+
+</html>

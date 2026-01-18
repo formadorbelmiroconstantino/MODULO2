@@ -1,0 +1,73 @@
+@charset "UTF-8";
+
+/*
+O que em HTML for id = em CSS será #
+O que em HTML for class = em CSS será .
+: = Pseudo-class
+:: = Pseudo-element
+> = Filho
+*/
+body{
+    background-color: rgb(113, 161, 161);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1{
+    color: rgb(162, 48, 48);
+}
+
+h1#principal{
+    text-align: center;
+    background-color: blanchedalmond;
+    color: black;
+}
+
+h2{
+color: aliceblue;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse; /*Deixar uma border simple*/
+}
+
+th{
+    background-color: blanchedalmond;
+    color: #331f19;
+    padding: 1rem;
+}
+
+td{
+    color: #331f19;
+    padding: 1rem;
+    text-align: center;
+}
+
+tfoot td{
+    text-align: left;
+    background-color: #331f19;
+    color: #F4F0EA;
+}
+
+.basico{
+    background-color: #F4F0EA;
+    font-weight: bold;
+color: #000;
+}
+
+.intermediario{
+    background-color: #000;
+    color: #fff;
+}
+
+.avancasdo{
+    background-image: linear-gradient(to left, rgb(0, 0, 252));
+}
+
+h1.site{
+    text-align: center;
+}
+
+.destaque{
+    background-color: rgb(75, 117, 75);
+}

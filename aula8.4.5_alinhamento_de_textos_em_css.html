@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alinhamento de Textos com CSs</title>
+  <style>
+    @font-face {
+      /* Nome que você vai usar no CSS */
+      font-family: 'love';
+      /* Caminho para o arquivo */
+      src: url('fonts/love story ttf.ttf') format('truetype'),
+        /* Tipos de format()
+      src: url('minhafonte.woff2') format('woff2'), // 1. WOFF2 (mais moderno) 
+       url('minhafonte.woff') format('woff'),    //2. WOFF (amplamente suportado) 
+       url('minhafonte.ttf') format('truetype'),  //3. TTF (compatibilidade) 
+       url('minhafonte.otf') format('opentype'),// 4. OTF (compatibilidade) 
+       url('minhafonte.svg') format('svg');     
+     */
+
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      /*Font serifada*/
+    }
+
+    h1 {
+      font-family: 'Times New Roman', Times, serif;
+      /*Font não serifada*/
+      font-size: 3em;
+    }
+
+    h1 {
+      font-family: 'love';
+      text-align: center;
+
+    }
+h3{
+  text-align: right;
+}
+    p {
+      text-align: justify;
+      text-indent: 40px; /*Identar o texto para funcionar como parágrafo do Word*/
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <h1>Alinhamento de Textos com CSS</h1>
+
+    <p>Para alinhar textos com CSS, use a propriedade text-align com valores como left (esquerda), center (centro), right (direita) ou justify (justificado), aplicando-a ao elemento pai para posicionar o conteúdo inline dentro dele, o que é essencial para a estética e legibilidade da página. Para alinhamento vertical e centralização complexa de blocos, use display: flex ou display: grid no contêiner pai, combinando align-items (vertical) e justify-content (horizontal).</p>
+
+    <h2>Alinhamento Horizontal (text-align)</h2>
+    <p><ul><li>text-align: left;: Alinha o texto à esquerda (padrão).</li>
+<li>text-align: center;: Centraliza o texto.</li>
+<li>text-align: right;: Alinha o texto à direita.</li>
+<li>text-align: justify;: Estica as palavras para preencher a linha, alinhando as bordas esquerda e direita.</li></ul></p>
+
+<hr>
+<p>Textos Justificados</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque veniam reiciendis blanditiis consequatur dolor, laboriosam facilis aliquid, perspiciatis, itaque tempore aut est? Rem blanditiis et cumque repellat nisi. Dolorum, consectetur.
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Culpa unde ipsum amet ad reprehenderit? Asperiores perferendis, error nisi, quasi explicabo veniam nihil quis voluptates aliquam, itaque id odit voluptatem! Eius?
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi, pariatur! Voluptas error dolor recusandae perspiciatis reprehenderit voluptatibus nihil, hic similique officiis iste numquam sunt laudantium libero. Repudiandae consequuntur accusamus tempore.
+    </p>
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam minima cupiditate in reprehenderit nesciunt nobis dicta porro aliquid, est quasi iusto sapiente. Voluptatibus, in. Qui voluptatem quidem laudantium ratione quaerat.
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus modi repellendus nihil culpa quam neque ea nisi consequuntur sint, commodi illum nam debitis sit ex officiis fugit. Eaque, odit corrupti?
+    </p>
+<p> Lorem ipsum, dolor sit amet consectetur adipisicing elit. Expedita eum atque, dolorem, fugiat voluptatibus sint eaque tenetur harum asperiores ab facere iure labore architecto modi at voluptatem. Tempora, corporis ipsa.</p> 
+<hr>
+<h3>Texto Alinhado à Direita</h3>
+  </main>
+
+</body>
+
+</html>

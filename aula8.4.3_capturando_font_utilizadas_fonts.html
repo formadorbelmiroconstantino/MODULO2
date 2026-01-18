@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Capturando as Fontes Utilizadas em um Site</title>
+  <style>
+    @font-face {
+      /* Nome que você vai usar no CSS */
+      font-family: 'love';
+      /* Caminho para o arquivo */
+      src: url('fonts/love story ttf.ttf') format('truetype'),
+        /* Tipos de format()
+      src: url('minhafonte.woff2') format('woff2'), // 1. WOFF2 (mais moderno) 
+       url('minhafonte.woff') format('woff'),    //2. WOFF (amplamente suportado) 
+       url('minhafonte.ttf') format('truetype'),  //3. TTF (compatibilidade) 
+       url('minhafonte.otf') format('opentype'),// 4. OTF (compatibilidade) 
+       url('minhafonte.svg') format('svg');     
+     */
+
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      /*Font serifada*/
+    }
+
+    h1 {
+      font-family: 'Times New Roman', Times, serif;
+      /*Font não serifada*/
+      font-size: 3em;
+    }
+
+    h1 {
+      font-family: 'love';
+
+    }
+
+    p {
+      text-align: justify;
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <h1>Capturando as Fontes Utilizadas em um Site, Como Texto</h1>
+
+    <p>Para descobrir as fontes de um site, use ferramentas no navegador como o WhatFont (extensão para Chrome) ou as
+      Ferramentas do Desenvolvedor para ver o código-fonte e CSS, identificando a fonte em tempo real; ou, para fontes
+      em imagens, use sites como o WhatTheFont (MyFonts) ou o Font Squirrel Matcherator, enviando um print da imagem
+      para análise.</p>
+
+    <h2>1. Usando Extensões do Navegador (Mais Rápido)</h2>
+    <p>
+    <ol>
+      <li>Instale uma Extensão: Vá até a Chrome Web Store e adicione a extensão WhatFont ao seu Chrome, por exemplo.
+      </li>
+      <li>Active a Extensão: Clique no ícone da extensão (geralmente um quebra-cabeça ou o ícone do WhatFont) e depois
+        fixe-o
+        na barra de ferramentas para acesso fácil.</li>
+      <li>Identifique a Fonte: Navegue pelo site desejado. Clique no ícone da extensão e passe o mouse sobre o texto. O
+        nome
+        da fonte, tamanho e outras propriedades aparecerão em um pop-up.</li>
+    </ol>
+    </p>
+
+    <h2>2. Usando Ferramentas do Desenvolvedor (Manual)</h2>
+    <ol>
+      <li>Abra as Ferramentas: No Chrome, clique com o botão direito no texto e seleccione Inspecionar (ou pressione
+        Ctrl+Shift+I / Cmd+Option+I).</li>
+      <li>Analise o CSS: Na aba "Elementos", você verá o HTML. Selecione o texto e, na aba Estilos (ou Computed),
+        procure pelas propriedades font-family, font-size, font-weight, etc., para ver as fontes carregadas via CSS.
+      </li>
+    </ol>
+    <h2>3. Para Fontes em Imagens</h2>
+    <ol>
+      <li>Faça um Print: Tire um print da área do site com a fonte que você quer descobrir.</li>
+      <li>Use Ferramentas Online:</li>
+      <ol>
+        <li>WhatTheFont (MyFonts): Acesse myfonts.com/pages/whatthefont, faça upload da imagem e a ferramenta sugerirá
+          fontes correspondentes.</li>
+        <li>Font Squirrel Matcherator: fontsquirrel.com/matcherator oferece uma ferramenta similar para upload de
+          imagens e identificação de fontes.</li>
+      </ol>
+    </ol>
+
+    <hr>
+<h2>Utilizando a Extensão Fonts Ninja para Capturar Fontes</h2>
+ <p>
+   Para capturar e identificar fontes de qualquer site em 2026 usando o Fonts Ninja, siga este guia direto:
+
+<ol><li>Instalação</li>
+A ferramenta está disponível como uma extensão gratuita para os principais navegadores, como Chrome, Firefox e Safari.</li> 
+<ul><li>Acesse a Chrome Web Store ou o site oficial Fonts Ninja para baixar.</li>
+<li>Após instalar, recomenda-se "fixar" o ícone (ícone de quebra-cabeça > fixar) na barra de ferramentas para acesso rápido.</li></ul>
+ 
+<li>Como capturar as fontes</li>
+<ol><li>Active a extensão: Clique no ícone do Fonts Ninja enquanto estiver no site desejado.</li>
+<li>Passe o mouse: Ao mover o cursor sobre qualquer texto, uma janela flutuante revelará instantaneamente:</li>
+<ol><li>Nome da fonte.</li>
+<li>Tamanho e peso (ex: Bold, Regular).</li>
+<li>Espaçamento entre letras e altura da linha.</li>
+<li>Código hexadecimal da cor.</li></ol>
+<li>Resumo da página: A janela principal da extensão exibe uma lista de todas as fontes utilizadas naquela página específica. </li></ol>
+<li>Recursos Extras</li>
+<ul><li>Favoritos: Você pode clicar no ícone de marcador (bookmark) para salvar fontes em coleções personalizadas dentro da sua conta.</li>
+<li>Downloads e Testes: A ferramenta informa se a fonte é gratuita ou paga, fornecendo links diretos para download ou compra no site do fornecedor.</li>
+<li>Fontes Similares: O algoritmo sugere alternativas parecidas caso a fonte original seja paga ou indisponível.</li></ul> 
+<strong>Nota:</strong> O Fonts Ninja identifica fontes via código HTML/CSS; portanto, ele geralmente não consegue detectar fontes inseridas dentro de imagens. Por outro lado, conhecendo a fonte que o Fonts Ninja passou, entre no site do DaFont ou de um outro site para fontes, como o Google Fonts, e pesquise-a. </li></ol>
+    </p>
+  </main>
+
+</body>
+
+</html>

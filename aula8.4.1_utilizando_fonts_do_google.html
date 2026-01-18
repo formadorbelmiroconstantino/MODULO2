@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Utilizando Google Fonts em css</title>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+      @import url('https://fonts.googleapis.com/css2?family=Fredericka+the+Great&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+        body{
+          /*Para vermos o peso das fontes, nao podemos utilizar essas fonts normais
+            font-family: Arial, Helvetica, sans-serif;*/
+            /*Tamanho padrao dos navegadores, geralmente igual a 1em*/
+            font-size: 16px; 
+             font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+        }
+h1{
+    font-family: "Fredericka the Great", serif;
+  font-weight: 900;
+  font-style: normal;
+}
+        h2{
+            font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+        }
+        p{
+            text-align: justify;
+
+            /*Peso*/
+            font-weight: 400; /*E o peso normal*/
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <h1>Utilizando Google Fonts em css</h1>
+
+        <p>Para usar o <a href="https://fonts.google.com/" target="_blank">Google Fonts</a> em CSS, primeiro você precisa vincular a fonte no seu HTML ou importar no seu arquivo CSS, e depois aplicá-la usando a propriedade font-family.</p>
+
+        <p><strong>Observação:</strong>Não exagere com muitas fontes, 3 fontes já são suficientes para o teu site, onde vai distribuir uma para os títulos grandes, outra para os títulos menores e um normal para todo o conteúdo do site.</p>
+
+          <hr>
+          <h2>Passo 1: Escolha a fonte no Google Fonts</h2>
+<ol><li>Vá para o site Google Fonts.</li>
+<li>Navegue ou pesquise pela fonte desejada (ex: "Roboto").</li>
+<li>Clique na fonte e seleccione os estilos (pesos e itálico) que você precisa, clicando em Select this style.</li>
+<li>Um painel lateral ou inferior se abrirá com as opções de incorporação. </li></ol>
+<hr>
+<h2>Passo 2: Adicione a fonte ao seu projecto</h2> 
+<p>Você tem duas maneiras principais de fazer isso:</p>
+<p>Opção A: Usando a tag &lt;link&gt; (Recomendado para HTML) <br> 
+Na seção &lt;head&gt; do seu arquivo HTML, cole o código &lt;link&gt; fornecido pelo Google Fonts. Este método é geralmente o mais rápido.</p> 
+
+<p>
+  &lt;head&gt; <br>
+    &lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt; <br>
+    &lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin&gt; <br>
+    &lt;link href="fonts.googleapis.com" rel="stylesheet"&gt; <br>
+&lt;/head&gt;
+</p>
+
+<p>Opção B: Usando @import (Para arquivos CSS) <br>
+No topo do seu arquivo CSS (antes de qualquer outra regra CSS), adicione a regra @import fornecida.</p>
+<p>@import url('fonts.googleapis.com'); <br>
+/* Outras regras CSS começam aqui */
+</p>
+<hr>
+<h2>Passo 3: Aplique a fonte no CSS </h2>
+<p>Depois de vincular ou importar a fonte, use a propriedade font-family no seu CSS para aplicá-la aos elementos desejados. Sempre inclua uma fonte de fallback genérica (como sans-serif ou serif) para garantir que o navegador exiba um estilo semelhante se a fonte do Google falhar ao carregar. </p>
+<p>
+  body { <br>
+    font-family: 'Roboto', sans-serif; <br>
+} <br>
+
+h1 { <br>
+    font-family: 'Roboto', sans-serif; <br>
+    font-weight: 700; /* Use o peso que você importou */ <br>
+}
+</p>
+
+<p>
+  Dicas de Optimização
+<ul><li>Importe apenas os pesos necessários: Carregar muitos pesos e estilos de fonte pode tornar seu site mais lento. Seleccione, apenas, o que você realmente vai utilizar (ex: regular 400 e bold 700).</li>
+<li>Use font-display: swap: Este parâmetro, incluído no código de importação padrão do Google, instrui o navegador a usar uma fonte do sistema temporariamente enquanto a fonte do Google carrega, melhorando a experiência do usuário.</li>
+<li>Fallback: Como mencionado acima, a fonte de fallback é crucial para a compatibilidade e a experiência do utilizador/usuário.</li></ul> 
+</p>
+
+<hr>
+
+
+    </main>
+
+</body>
+
+</html>

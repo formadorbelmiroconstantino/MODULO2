@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peso, estilo e shorthand font em css</title>
+    <style>
+        body{
+          /*Para vermos o peso das fontes, nao podemos utilizar essas fonts normais
+            font-family: Arial, Helvetica, sans-serif;*/
+            font-size: 16px; /*Tamanho padrao dos navegadores, geralmente igual a 1em*/
+        }
+        p{
+            text-align: justify;
+
+            /*Peso*/
+            font-weight: 400; /*E o peso normal*/
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <h1>Peso, estilo e shorthand font em CSS</h1>
+
+        <p>Em CSS, Peso (com font-weight) define a espessura do texto (normal, bold, 100-900), Estilo (com font-style) define itálico (italic, oblique, normal) e a propriedade font é o atalho (shorthand) que combina peso, estilo, tamanho, família e linha, sendo um método eficiente para estilizar fontes de uma vez só, como font: 700 16px Arial, sans-serif;.</p>
+
+          <hr>
+          <h2>1. Peso da Fonte (font-weight)</h2>
+<p>Controla a "grossura" ou "leveza" do texto.</p>
+<ul><li>Valores: normal (padrão, 400), bold (700), bolder, lighter, ou números de 100 (mais fino) a 900 (mais grosso).</li>
+<li>Exemplo: font-weight: 600; ou font-weight: bold;. </li></ul>
+
+<h2>2. Estilo da Fonte (font-style)</h2>
+<p>Define a inclinação do texto.</p>
+<ul><li>Valores: normal (padrão), italic (itálico), oblique (oblíquo).</li>
+<li>Exemplo: font-style: italic; </li></ul>
+
+<h2>3. Propriedade Shorthand (font)</h2>
+<p>Combina várias propriedades de fonte em uma única declaração, facilitando a manutenção do código. </p>
+<ul><li>Ordem (importante): font-style font-variant font-weight font-size/line-height font-family.</li>
+<li>Exemplo: p {
+  font: italic bold 1.2em "Helvetica Neue", sans-serif;
+}
+</li></ul>
+
+<p><em>(Nesse exemplo, está definindo itálico, negrito, tamanho de 1.2em e a família Arial/sans-serif). </em></p>
+
+<h3>Text-Decoration</h3>
+<p>O text-decoration é uma propriedade de estilização de bloco ou linha, e não uma característica intrínseca da fonte escolhida. Você pode aplicar um sublinhado a qualquer fonte, mas o "itálico" ou o "negrito" dependem de como a fonte foi desenhada ou renderizada.</p>
+
+<h4>Como usar correctamente</h4>
+<p>Você deve declarar o text-decoration separadamente do atalho font:</p>
+.exemplo { <br>
+  /* Define peso, tamanho e família */ <br>
+  font: bold 18px Arial, sans-serif; <br>
+  
+  /* Define a decoração separadamente */ <br>
+  text-decoration: underline;  <br>
+}
+
+<h4>Shorthand do Text-Decoration</h4>
+<p>O text-decoration possui seu próprio shorthand (introduzido no CSS3), que permite definir a linha, a cor e o estilo (sólido, ondulado, etc.) em uma linha:</p>
+<ul><li>Sintaxe: text-decoration: [line] [color] [style] [thickness];</li>
+<li>Exemplo: text-decoration: underline red wavy 2px;</li></ul>
+<p>Para entender todas as possibilidades de decoração, você pode consultar o guia de text-decoration na MDN Web Docs</p>
+
+<hr>
+
+
+
+
+<h3>Exemplos Práticos</h3>
+<ul><li>Somente Peso: h1 { font-weight: 700; }. </li>
+ <li>Somente Estilo: em { font-style: italic; }. </li>
+ <li>Shorthand (Tamanho e Família): body { font: 16px Arial, sans-serif; }. </li>
+ <li>Shorthand Completo: header { font: 24px 'Open Sans', sans-serif; }. </li></ul>
+
+ <p><strong>O peso da fonte e o seu estilo não funcionam em fonts normais como font-family: Arial, Helvetica, sans-serif;</strong></p>
+    </main>
+
+</body>
+
+</html>
